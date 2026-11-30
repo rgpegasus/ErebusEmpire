@@ -7,6 +7,7 @@ import {
   DonateIcon,
   AlreadySeenIcon,
   SettingsIcon,
+  SocialIcon,
   OnHoldIcon,
   FavoriteIcon,
 } from "@utils/dispatchers/Icons"
@@ -15,11 +16,14 @@ import Navigation from "./components/navigation/Navigation"
 import OpenUserDropdown from "./components/open-user-dropdown/OpenUserDropdown"
 import ProfileEditor from "./components/profile-editor/ProfileEditor"
 import { UserContext } from "@context/user-context/UserContext"
+import { usePresenceState } from "@services/social/presence"
+
 
 function UserDropdown() {
   const { toolBar } = useContext(UserContext)
   const [editMode, setEditMode] = useState(false)
   const [menuVisible, setMenuVisible] = useState(false)
+  const { pending } = usePresenceState()
   const OpenUserDropdownRef = useRef(null)
   const userDropdownRef = useRef(null) 
   const [isCropping, setIsCropping] = useState(false)
@@ -70,6 +74,13 @@ function UserDropdown() {
                 to="/erebus-empire/settings"
                 icon={<SettingsIcon />}
                 label="Paramètres"
+                onNavigate={() => setMenuVisible(false)}
+              />
+              <Navigation
+                to="/erebus-empire/social"
+                icon={<SocialIcon />}
+                label="Social"
+                badge={pending}
                 onNavigate={() => setMenuVisible(false)}
               />
               <div className={styles.Separation}></div>

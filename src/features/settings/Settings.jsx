@@ -3,7 +3,7 @@ import styles from "./Settings.module.css"
 import { UserContext } from '@context/user-context/UserContext';
 import { useNavigate } from 'react-router-dom';
 import { PinIcon, ProfileIcon, ColorPaletteIcon, ArrowIcon } from '@utils/dispatchers/Icons';
-import { ChevronRight, ChevronDown, Bell } from 'lucide-react';
+import { ChevronDown, Bell } from 'lucide-react';
 import { GrLanguage } from "react-icons/gr";
 import { FaInfoCircle } from "react-icons/fa";
 import { FlagDispatcher } from "@utils/dispatchers/Flags"

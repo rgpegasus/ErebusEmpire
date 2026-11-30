@@ -4,7 +4,7 @@ import Cropper from 'react-easy-crop';
 import styles from './EditImg.module.css'
 
 
-const EditImg = ({imageSrc, setImageSrc, crop, setCrop, zoom, setZoom, onSave, setIsCropping}) => {
+const EditImg = ({imageSrc, setImageSrc, crop, setCrop, zoom, setZoom, onSave, setIsCropping, aspect = 1, shape = "round", maxWidth = Infinity}) => {
   const [croppedAreaPixels, setCroppedAreaPixels] = useState(null);
   const containerRef = useRef(null)
 
@@ -33,8 +33,9 @@ useEffect(() => {
   const getCroppedImg = async (imageSrc, croppedAreaPixels) => {
       const image = await createImage(imageSrc);
       const canvas = document.createElement('canvas');
-      canvas.width = croppedAreaPixels.width;
-      canvas.height = croppedAreaPixels.height;
+      const scale = Math.min(1, maxWidth / croppedAreaPixels.width);
+      canvas.width = croppedAreaPixels.width * scale;
+      canvas.height = croppedAreaPixels.height * scale;
       const ctx = canvas.getContext('2d');
   
       ctx.drawImage(
@@ -45,8 +46,8 @@ useEffect(() => {
         croppedAreaPixels.height,
         0,
         0,
-        croppedAreaPixels.width,
-        croppedAreaPixels.height
+        canvas.width,
+        canvas.height
       );
   
       return canvas.toDataURL('image/jpeg', 0.9);
@@ -77,9 +78,9 @@ useEffect(() => {
               image={imageSrc}
               crop={crop}
               zoom={zoom}
-              aspect={1}
+              aspect={aspect}
               showGrid={false}
-              cropShape="round"
+              cropShape={shape}
               onCropChange={setCrop}
               onZoomChange={setZoom}
               onCropComplete={onCropComplete}

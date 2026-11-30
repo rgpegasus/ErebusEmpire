@@ -16,6 +16,7 @@ export const Dispatcher = () => {
   const [animeTitle, setAnimeTitle] = useState(
     location.state?.animeInfo?.title || location.state?.animeTitle || "",
   )
+  const [seasonNumber, setSeasonNumber] = useState(location.state?.seasonNumber || null)
   const [seasonTitle, setSeasonTitle] = useState(location.state?.seasonTitle || "")
   const [episodeTitle, setEpisodeTitle] = useState(location.state?.episodeTitle || "")
   const [animeCover, setAnimeCover] = useState(
@@ -63,15 +64,33 @@ export const Dispatcher = () => {
           setAnimeCover(info?.cover)
           setAnimeMal(info?.malUrl)
         }
-        let currentSeason
+        let currentSeason = null
         if (!seasonTitle || !seasonUrl) {
           const result = await window.api.invoke(
             "get-seasons",
             `${BASE_URL}/catalogue/${animeId}/`,
           )
-          currentSeason = result?.find((season) => season.url.split("/")[5] === seasonId)
+
+          const index = result?.findIndex(
+            (season) => season.url.split("/")[5] === seasonId
+          ) ?? -1
+
+          currentSeason = index !== -1 ? result[index] : null
+
           setSeasonUrl(currentSeason?.url)
           setSeasonTitle(currentSeason?.title)
+
+          const animeSeasons = (result ?? []).filter(
+            (season) => season.type.toLowerCase() === "anime"
+          )
+
+          const animeSeasonIndex = animeSeasons.findIndex(
+            (season) => season.url.split("/")[5] === seasonId
+          )
+
+          setSeasonNumber(
+            animeSeasonIndex === -1 ? null : animeSeasonIndex + 1
+          )
         }
         if (!selectedLanguage) {
           setSelectedLanguage(currentSeason?.language)
@@ -194,6 +213,7 @@ export const Dispatcher = () => {
         contents={contents}
         availableLanguages={availableLanguages}
         animeMalId={animeMal?.split("/")[4]}
+        seasonNumber={seasonNumber}
         restored={restored}
         getEpisodeTitle={getEpisodeTitle}
         getWatchDataRef={getWatchDataRef}

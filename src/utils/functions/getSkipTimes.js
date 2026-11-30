@@ -39,6 +39,7 @@ function fetchMedia(id) {
   }
   return memo.get(id);
 }
+
 function next(media, type) {
   const date = ({ startDate: d }) => (d.year ?? 9999) * 10000 + (d.month ?? 0) * 100 + (d.day ?? 0);
   return media.relations.edges
@@ -59,20 +60,23 @@ async function getSeason(anyMalId, wanted) {
   }
 
   seen.clear();
+
   for (let season = 1; ; season++) {
     seen.add(id);
     const media = await fetchMedia(id);
-    if (season === wanted) return { malId: id, duration: media.duration };
+    if (season === wanted) return { malId: id, duration: media.duration, single: false };
     const down = next(media, "SEQUEL");
-    if (!down || seen.has(down)) return null;
+    if (!down || seen.has(down)) {
+      return season === 1 ? { malId: id, duration: media.duration, single: true } : null;
+    }
     id = down;
   }
 }
 
-export async function getSkipTimes(animeMalId, wantedSeason, wantedEpisode, videoLength) {
+export async function getSkipTimes(animeMalId, wantedSeason, ep, videoLength, episodesBefore = 0) {
   const season = await getSeason(animeMalId, Number(wantedSeason));
   if (!season) return null;
-
+  const malEp = season.single ? episodesBefore + Number(ep) : Number(ep);
   const len = videoLength ? Math.round(videoLength) : (season.duration ?? 24) * 60;
   const lengths = videoLength ? [len, 0] : [len, 0, len - 10, len + 10];
 
@@ -81,7 +85,7 @@ export async function getSkipTimes(animeMalId, wantedSeason, wantedEpisode, vide
       const params = new URLSearchParams({ episodeLength: l });
       ["op", "ed", "mixed-op", "mixed-ed", "recap"].forEach(t => params.append("types", t));
 
-      const res = await fetch(`https://api.aniskip.com/v2/skip-times/${season.malId}/${wantedEpisode}?${params}`, {
+      const res = await fetch(`https://api.aniskip.com/v2/skip-times/${season.malId}/${malEp}?${params}`, {
         signal: AbortSignal.timeout(8000),
       });
       const data = res.ok ? await res.json() : null;

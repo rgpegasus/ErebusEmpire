@@ -1,7 +1,19 @@
 .Container {
+  position: relative;
   display: flex;
   align-items: center;
   cursor: pointer;
+}
+
+.Badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-logo);
+  border: 3px solid var(--color-background);
 }
 
 .ProfileImg {

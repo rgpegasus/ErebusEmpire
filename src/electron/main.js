@@ -37,11 +37,21 @@ function sendDeepLink(url) {
   mainWindow.webContents.isLoading() ? mainWindow.webContents.once("did-finish-load", send) : send()
 }
 
+
 function createWindow(route = "/") {
   mainWindow = new BrowserWindow({
-    width: 1500, height: 1000, minWidth: 960, minHeight: 540,
-    show: false, frame: false, titleBarStyle: "hidden",
+    width: 1500,
+    height: 1000,
+    minWidth: 960,
+    minHeight: 540,
+
+    show: false,
+    frame: false,
+    titleBarStyle: "hidden",
+    backgroundColor: "#0b0c10",
+
     ...(process.platform === "linux" ? { icon: ErebusIcon } : {}),
+
     webPreferences: {
       preload: join(__dirname, "../preload/preload.js"),
       contextIsolation: true,
@@ -51,22 +61,38 @@ function createWindow(route = "/") {
     },
   })
 
-  mainWindow.on("ready-to-show", () => { mainWindow.maximize(); mainWindow.show() })
+  mainWindow.maximize()
+
+  mainWindow.once("ready-to-show", () => {
+    mainWindow.show()
+  })
 
   mainWindow.webContents.setWindowOpenHandler(({ url }) => {
-    if (/^https:\/\//i.test(url)) shell.openExternal(url) 
+    if (/^https:\/\//i.test(url)) shell.openExternal(url)
     return { action: "deny" }
   })
+
   mainWindow.webContents.on("will-navigate", (e, url) => {
-    const own = is.dev && process.env.ELECTRON_RENDERER_URL && url.startsWith(process.env.ELECTRON_RENDERER_URL)
+    const own = is.dev &&
+      process.env.ELECTRON_RENDERER_URL &&
+      url.startsWith(process.env.ELECTRON_RENDERER_URL)
+
     if (!own && !url.startsWith("file://")) e.preventDefault()
   })
 
-  if (is.dev && process.env.ELECTRON_RENDERER_URL) mainWindow.loadURL(`${process.env.ELECTRON_RENDERER_URL}#${route}`)
-  else mainWindow.loadFile(join(__dirname, "../renderer/index.html"), { hash: route })
+  if (is.dev && process.env.ELECTRON_RENDERER_URL) {
+    mainWindow.loadURL(`${process.env.ELECTRON_RENDERER_URL}#${route}`)
+  } else {
+    mainWindow.loadFile(join(__dirname, "../renderer/index.html"), {
+      hash: route,
+    })
+  }
 
-  mainWindow.on("closed", () => { mainWindow = null })
+  mainWindow.on("closed", () => {
+    mainWindow = null
+  })
 }
+
 
 const HEADER_RULES = [
   { match: /(^|\.)uqload\.(vc|com|to)$/i, referer: "https://uqload.vc/" },

@@ -2,7 +2,7 @@ import { contextBridge, ipcRenderer } from "electron"
 
 const INVOKE = new Set([
   "get-working-url", "search-anime", "random-anime", "info-anime", "get-seasons",
-  "get-available-languages", "get-episodes", "get-latest-episode", "get-latest-scans",
+  "get-available-languages", "get-episodes", "get-episodes-before", "get-latest-episode", "get-latest-scans",
   "get-all-anime", "get-scans-chapter", "get-scans-img", "get-url", "resolve-sources",
   "download-video", "cancel-download", "get-downloads", "delete-episode",
   "export-data", "import-data", "get-install-date",

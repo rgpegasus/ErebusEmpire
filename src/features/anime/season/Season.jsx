@@ -19,6 +19,7 @@ export const Season = () => {
   const [animeInfo, setAnimeInfo] = useState(null)
   const [coverInfo, setCoverInfo] = useState(null)
 
+  const [seasonNumber, setSeasonNumber] = useState(location.state?.seasonNumber || null)
   const [seasons, setSeasons] = useState([])
   const [selectedSeason, setSelectedSeason] = useState("")
   const [contentType, setContentType] = useState("anime")
@@ -74,20 +75,33 @@ export const Season = () => {
     const fetchSeasons = async () => {
       try {
         setLoading(true)
+
         let result = []
-        if (seasons.length == 0) {
+
+        if (seasons.length === 0) {
           result = await window.api.invoke("get-seasons", animeUrl)
+
           if (result?.length === 0) {
             console.warn("Aucune saison trouvée ou erreur:", result?.error)
             setSeasons([])
             setSelectedSeason(null)
             return
           }
+
           if (!seasonId) {
-            navigate(`/erebus-empire/${animeId}/${result?.[0]?.url.split("/")?.[5]}`, { replace: true })
+            navigate(
+              `/erebus-empire/${animeId}/${result?.[0]?.url.split("/")?.[5]}`,
+              { replace: true }
+            )
           }
-          const animeSeasons = result.filter((season) => season.type.toLowerCase() ==="anime")
-          const scanSeasons = result.filter((season) => season.type.toLowerCase() ==="scans")
+
+          const animeSeasons = result.filter(
+            (season) => season.type.toLowerCase() === "anime"
+          )
+
+          const scanSeasons = result.filter(
+            (season) => season.type.toLowerCase() === "scans"
+          )
 
           setAvailableContentTypes({
             hasAnime: animeSeasons.length > 0,
@@ -96,12 +110,28 @@ export const Season = () => {
 
           setSeasons(result)
         }
-        const currentSeason =
-          result?.find((season) => season.url.split("/")[5] === seasonId) ||
-          seasons?.find((season) => season.url.split("/")[5] === seasonId) ||
-          seasons?.[0] ||
-          result?.[0]
-        
+
+        const allSeasons = result?.length > 0 ? result : seasons
+
+        const effectiveSeasonId =
+          seasonId || allSeasons?.[0]?.url.split("/")[5]
+
+        const currentSeason = allSeasons.find(
+          (season) => season.url.split("/")[5] === effectiveSeasonId
+        ) ?? null
+
+        const animeSeasons = allSeasons.filter(
+          (season) => season.type.toLowerCase() === "anime"
+        )
+
+        const animeSeasonIndex = animeSeasons.findIndex(
+          (season) => season.url.split("/")[5] === effectiveSeasonId
+        )
+
+        setSeasonNumber(
+          animeSeasonIndex === -1 ? null : animeSeasonIndex + 1
+        )
+
         const baseSeasonUrl = currentSeason?.url.split("/").slice(0, 6).join("/")
         setSelectedSeason(baseSeasonUrl)
         setContentType(currentSeason?.type.toLowerCase() === "scans" ? "manga" : "anime")
@@ -258,6 +288,7 @@ export const Season = () => {
             selectedLanguage,
             contentType,
             animeInfo,
+            seasonNumber
           },
         })
       } else if (contentType === "manga") {

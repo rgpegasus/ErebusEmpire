@@ -4,7 +4,8 @@ import {
   FaUserCircle,
   FaShareSquare,
   FaCrown,
-  FaPlay 
+  FaPlay,
+  FaUserFriends
 } from "react-icons/fa";
 import { ImDownload2 } from "react-icons/im";
 import { VscChromeClose, VscChromeMaximize, VscChromeMinimize, VscChromeRestore, VscBell  } from "react-icons/vsc";
@@ -13,6 +14,7 @@ import {
 } from "react-icons/fa6";
 import { 
   MdFavorite,
+  MdModeEditOutline 
 } from "react-icons/md"; 
 import { 
   LuCircleCheckBig 
@@ -59,6 +61,7 @@ export const NotificationIcon = (props) => <VscBell  {...props} />;
 export const FavoriteIcon = (props) => <MdFavorite {...props} />;
 export const AlreadySeenIcon = (props) => <LuCircleCheckBig {...props} />;
 export const SettingsIcon = (props) => <IoSettingsSharp {...props} />;
+export const SocialIcon = (props) => <FaUserFriends  {...props} />;
 export const HistoryIcon = (props) => <PiClockCounterClockwiseBold {...props} />;
 export const OnHoldIcon = (props) => <BsHourglassSplit {...props} />;
 export const ErebusIcon = (props) => <ErebusIconSvg {...props} />;
@@ -83,5 +86,6 @@ export const SortIcon = (props) => <SortIconSvg {...props} />;
 export const PinIcon = (props) => <PiPushPinSimpleBold {...props} />;
 export const UnpinIcon = (props) => <PiPushPinSimpleSlashBold {...props} />;
 export const ScanIcon = (props) => <ScanIconSvg {...props} />
+export const EditIcon = (props) => <MdModeEditOutline  {...props} />
 
 

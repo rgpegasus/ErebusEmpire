@@ -3,7 +3,7 @@ import { ProfileIcon} from "@utils/dispatchers/Icons";
 import { UserContext } from '@context/user-context/UserContext';
 import styles from "./OpenUserDropdown.module.css";
 
-const OpenUserDropdown = ({ onClick }) => {
+const OpenUserDropdown = ({ onClick, badge }) => {
   const { profileImage } = useContext(UserContext);  
   const [imageError, setImageError] = useState(false);
   return (
@@ -19,6 +19,7 @@ const OpenUserDropdown = ({ onClick }) => {
       ) : (
         <ProfileIcon className={styles.ProfileImg} />
       )}
+      {badge > 0 && <span className={styles.Badge} />}
     </div>
   );
 };

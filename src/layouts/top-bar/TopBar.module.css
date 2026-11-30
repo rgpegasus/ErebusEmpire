@@ -8,9 +8,11 @@
   justify-content: space-between;
   z-index: 100;
   -webkit-backdrop-filter: blur(1.5px);
-  transition: ease all 0.3s;
+  transition: ease top 0.3s;
 }
-
+.Container.full {
+  width: 100%;
+}
 .PinToolBar {
   top: 40px;
 }
@@ -50,7 +52,7 @@
 
 @media (max-width: 1920px) {
   .Container {
-    width: calc(100% - 11x);
+    width: calc(100% - 11px);
     padding: calc(25px * 0.75) calc(50px * 0.75);
   }
 }

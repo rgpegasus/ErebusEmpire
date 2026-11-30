@@ -6,9 +6,9 @@ import EditImg from "./components/edit-img/EditImg"
 import styles from "./ProfileEditor.module.css"
 
 function ProfileEditor({ editMode, setEditMode, setIsCropping }) {
-  const { username, profileImage, updateUser } = useContext(UserContext)
+  const { displayName, profileImage, updateUser } = useContext(UserContext)
   const [imageSrc, setImageSrc] = useState(null)
-  const [tempUsername, setTempUsername] = useState(username)
+  const [tempDisplayName, setTempDisplayName] = useState(displayName)
   const [crop, setCrop] = useState({ x: 0, y: 0 })
   const [zoom, setZoom] = useState(1)
   const [showOptions, setShowOptions] = useState(false)
@@ -91,7 +91,7 @@ function ProfileEditor({ editMode, setEditMode, setIsCropping }) {
   const saveProfile = async (userId, name, avatarUrl) => {
     const { error } = await supabase
       .from("profiles")
-      .upsert({ id: userId, username: name, avatar_url: avatarUrl, updated_at: new Date().toISOString()})
+      .upsert({ id: userId, display_name: name, avatar_url: avatarUrl, updated_at: new Date().toISOString()})
     if (error) throw error
   }
 
@@ -116,21 +116,21 @@ function ProfileEditor({ editMode, setEditMode, setIsCropping }) {
   }
 
   const handleSaveCropped = async (img) => {
-    await applyProfile(tempUsername, img)
+    await applyProfile(tempDisplayName, img)
     setImageSrc(null)
     setIsCropping(false)
   }
 
   const resetProfilePhoto = async () => {
-    await applyProfile(tempUsername, null)
+    await applyProfile(tempDisplayName, null)
     setShowOptions(false)
   }
 
-  const handleUsernameChange = (e) => setTempUsername(e.target.value)
+  const handleDisplayNameChange = (e) => setTempDisplayName(e.target.value)
 
-  const validateUsername = async () => {
-    const finalName = tempUsername.trim() || "User"
-    setTempUsername(finalName)
+  const validateDisplayName = async () => {
+    const finalName = tempDisplayName.trim() || "User"
+    setTempDisplayName(finalName)
     await applyProfile(finalName)
     setIsEditingName(false)
   }
@@ -138,7 +138,7 @@ function ProfileEditor({ editMode, setEditMode, setIsCropping }) {
   const handleNameKeyDown = (e) => {
     if (e.key === "Enter") {
       e.preventDefault()
-      validateUsername()
+      validateDisplayName()
     }
   }
 
@@ -189,16 +189,16 @@ function ProfileEditor({ editMode, setEditMode, setIsCropping }) {
                 className={styles.InputName}
                 type="text"
                 maxLength="16"
-                value={tempUsername}
-                onChange={handleUsernameChange}
+                value={tempDisplayName}
+                onChange={handleDisplayNameChange}
                 placeholder="Entrez un pseudo"
                 onKeyDown={handleNameKeyDown}
-                onBlur={validateUsername}
+                onBlur={validateDisplayName}
                 autoFocus
               />
             ) : (
               <div className={`${styles.ProfileName} ${editMode ? styles.editable : ""}`}>
-                {username}
+                {displayName}
               </div>
             )}
           </div>
