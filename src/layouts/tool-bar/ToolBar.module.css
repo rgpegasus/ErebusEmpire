@@ -1,10 +1,10 @@
 .Container {
   position: fixed;
-  top: calc(-40px);
+  top: calc(-1 * var(--size-toolbar));
   left: 0;
   width: 100%;
   padding-left: 25px;
-  height: 40px;
+  height: var(--size-toolbar);
   background: var(--color-background);
   border-bottom: 1px solid var(--color-separation);
   display: flex;
@@ -128,4 +128,5 @@
 .ActionButtons:last-child .ContainerButton:last-child:hover .Button  {
   color: var(--color-text-primary);
 }
+
 

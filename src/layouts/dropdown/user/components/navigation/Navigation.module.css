@@ -42,37 +42,13 @@
 
 .OngletBox:last-child,
 .OngletBoxClick:last-child {
-  margin: 0 0 20px 0;
+  margin: 0 0 10px 0;
 }
 .OngletBoxSelect,
 .OngletBoxClick:hover,
 .OngletBox:hover {
   background-color: var(--color-separation);
 }
-
-
-.Logo {
-  width: 30px;
-  margin-right: 35px;
-} 
-
-.LogoImg {
-  width: 30px;
-  height: 30px;
-  margin-right: 25px;
-}
-.Link {
-  padding: 17px 50px;
-}
-.Label {
-  font-size: 20px;
-  letter-spacing: 1.5px;
-}
-.OngletBoxClick {
-  padding: 17px 50px;
-}
-
-
 
 @media (max-width: 1920px) {
   .Logo {
@@ -96,7 +72,7 @@
   }
   .OngletBox:last-child,
   .OngletBoxClick:last-child {
-    margin: 0 0 calc(20px * 0.75) 0;
+    margin: 0 0 calc(10px * 0.75) 0;
   }
 }
 @media (max-width: 1300px) {
@@ -121,7 +97,7 @@
   }
   .OngletBox:last-child,
   .OngletBoxClick:last-child {
-    margin: 0 0 calc(20px * 0.6) 0;
+    margin: 0 0 calc(10px * 0.6) 0;
   }
 }
 @media (max-width: 960px) {
@@ -146,6 +122,6 @@
   }
   .OngletBox:last-child,
   .OngletBoxClick:last-child {
-    margin: 0 0 calc(20px * 0.5) 0;
+    margin: 0 0 calc(10px * 0.5) 0;
   }
 }

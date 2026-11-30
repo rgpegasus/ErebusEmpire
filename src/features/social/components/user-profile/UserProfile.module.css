@@ -1,4 +1,3 @@
-
 .Container {
     position: relative;    
 }
@@ -154,4 +153,215 @@
     color: var(--color-logo);
     width: 50px;
     height: 50px;
+}
+
+@media (max-width: 1920px) {
+    .ElementsContainer {
+        padding: 0 calc(50px * 0.75);
+    }
+
+    .Cover  {
+        height: calc(600px * 0.75);
+    }
+    .BannerContainer {
+        height: calc(600px * 0.75);
+        gap: calc(50px * 0.75);
+    }
+    .AnimeTitle {
+        font-size: calc(50px * 0.75);
+    }
+    .AltTitles {   
+        font-size: calc(30px * 0.75);
+        letter-spacing: calc(-1px * 0.75);
+    }
+    .ProfileContainer {
+        margin-left: calc(50px * 0.75);
+    }
+    .ProfileImgContainer {
+        height: calc(150px * 0.75);
+        border: calc(7px * 0.75) solid var(--color-background);
+    }
+    .ProfileImg {
+        border: calc(3px * 0.75) solid var(--color-logo);
+    }
+    .PrecenseIcon {
+        height: calc(43px * 0.75);
+        width: calc(43px * 0.75);
+        border: calc(7px * 0.75) solid var(--color-background);
+    }
+    .EditIconContainer {
+        right: calc(50px * 0.75);
+        height: calc(40px * 0.75);
+        width: calc(40px * 0.75);
+        top: calc(var(--size-topbar) * 0.75);
+    }
+    .EditIcon {
+        height: calc(25px * 0.75);
+        width: calc(25px * 0.75);
+    }
+    .EditMenu {
+        margin-top: calc(10px * 0.75);
+        gap: calc(10px * 0.75);
+        width: calc(185px * 0.75);
+        padding: calc(7px * 0.75) calc(15px * 0.75);
+        border-radius: calc(7px * 0.75);
+        box-shadow: calc(-2px * 0.75) calc(5px * 0.75) calc(10px * 0.75) var(--color-shadow);
+        border-bottom: calc(1px * 0.75) solid var(--color-separation);
+        border-right: calc(1px * 0.75) solid var(--color-separation);
+    }
+    .EditOption {
+        padding-bottom: calc(7px * 0.75);
+        border-bottom: calc(1px * 0.75) solid var(--color-separation);
+        font-size: calc(15px * 0.75);
+    }
+    .MyFriendsContainer {
+        height: calc(60px * 0.75);
+        gap: calc(25px * 0.75);
+        font-size: calc(30px * 0.75);
+    }
+    .SocialIcon {
+        width: calc(50px * 0.75);
+        height: calc(50px * 0.75);
+    }
+}
+
+
+@media (max-width: 1300px) {
+    .ElementsContainer {
+        padding: 0 calc(50px * 0.6);
+    }
+
+    .Cover  {
+        height: calc(600px * 0.6);
+    }
+    .BannerContainer {
+        height: calc(600px * 0.6);
+        gap: calc(50px * 0.6);
+    }
+    .AnimeTitle {
+        font-size: calc(50px * 0.6);
+    }
+    .AltTitles {   
+        font-size: calc(30px * 0.6);
+        letter-spacing: calc(-1px * 0.6);
+    }
+    .ProfileContainer {
+        margin-left: calc(50px * 0.6);
+    }
+    .ProfileImgContainer {
+        height: calc(150px * 0.6);
+        border: calc(7px * 0.6) solid var(--color-background);
+    }
+    .ProfileImg {
+        border: calc(3px * 0.6) solid var(--color-logo);
+    }
+    .PrecenseIcon {
+        height: calc(43px * 0.6);
+        width: calc(43px * 0.6);
+        border: calc(7px * 0.6) solid var(--color-background);
+    }
+    .EditIconContainer {
+        right: calc(50px * 0.6);
+        height: calc(40px * 0.6);
+        width: calc(40px * 0.6);
+        top: calc(var(--size-topbar) * 0.6);
+    }
+    .EditIcon {
+        height: calc(25px * 0.6);
+        width: calc(25px * 0.6);
+    }
+    .EditMenu {
+        margin-top: calc(10px * 0.6);
+        gap: calc(10px * 0.6);
+        width: calc(185px * 0.6);
+        padding: calc(7px * 0.6) calc(15px * 0.6);
+        border-radius: calc(7px * 0.6);
+        box-shadow: calc(-2px * 0.6) calc(5px * 0.6) calc(10px * 0.6) var(--color-shadow);
+        border-bottom: calc(1px * 0.6) solid var(--color-separation);
+        border-right: calc(1px * 0.6) solid var(--color-separation);
+    }
+    .EditOption {
+        padding-bottom: calc(7px * 0.6);
+        border-bottom: calc(1px * 0.6) solid var(--color-separation);
+        font-size: calc(15px * 0.6);
+    }
+    .MyFriendsContainer {
+        height: calc(60px * 0.6);
+        gap: calc(25px * 0.6);
+        font-size: calc(30px * 0.6);
+    }
+    .SocialIcon {
+        width: calc(50px * 0.6);
+        height: calc(50px * 0.6);
+    }
+}
+
+@media (max-width: 960px) {
+    .ElementsContainer {
+        padding: 0 calc(50px * 0.5);
+    }
+
+    .Cover  {
+        height: calc(600px * 0.5);
+    }
+    .BannerContainer {
+        height: calc(600px * 0.5);
+        gap: calc(50px * 0.5);
+    }
+    .AnimeTitle {
+        font-size: calc(50px * 0.5);
+    }
+    .AltTitles {   
+        font-size: calc(30px * 0.5);
+        letter-spacing: calc(-1px * 0.5);
+    }
+    .ProfileContainer {
+        margin-left: calc(50px * 0.5);
+    }
+    .ProfileImgContainer {
+        height: calc(150px * 0.5);
+        border: calc(7px * 0.5) solid var(--color-background);
+    }
+    .ProfileImg {
+        border: calc(3px * 0.5) solid var(--color-logo);
+    }
+    .PrecenseIcon {
+        height: calc(43px * 0.5);
+        width: calc(43px * 0.5);
+        border: calc(7px * 0.5) solid var(--color-background);
+    }
+    .EditIconContainer {
+        right: calc(50px * 0.5);
+        height: calc(40px * 0.5);
+        width: calc(40px * 0.5);
+        top: calc(var(--size-topbar) * 0.5);
+    }
+    .EditIcon {
+        height: calc(25px * 0.5);
+        width: calc(25px * 0.5);
+    }
+    .EditMenu {
+        margin-top: calc(10px * 0.5);
+        gap: calc(10px * 0.5);
+        width: calc(185px * 0.5);
+        padding: calc(7px * 0.5) calc(15px * 0.5);
+        border-radius: calc(7px * 0.5);
+        box-shadow: calc(-2px * 0.5) calc(5px * 0.5) calc(10px * 0.5) var(--color-shadow);
+        border-bottom: calc(1px * 0.5) solid var(--color-separation);
+        border-right: calc(1px * 0.5) solid var(--color-separation);
+    }
+    .EditOption {
+        padding-bottom: calc(7px * 0.5);
+        border-bottom: calc(1px * 0.5) solid var(--color-separation);
+        font-size: calc(15px * 0.5);
+    }
+    .MyFriendsContainer {
+        height: calc(60px * 0.5);
+        gap: calc(25px * 0.5);
+        font-size: calc(30px * 0.5);
+    }
+    .SocialIcon {
+        width: calc(50px * 0.5);
+        height: calc(50px * 0.5);
+    }
 }

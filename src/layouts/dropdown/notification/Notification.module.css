@@ -25,7 +25,7 @@
   max-height: 660px;
 }
 .PinToolBar {
-  top:calc(40px + 150px);
+  top:calc(var(--size-toolbar) + 150px);
 }
 .ResultContainer::-webkit-scrollbar {
   width: 0;
@@ -118,7 +118,7 @@
     font-size: calc(20px * 0.75);
   }
   .PinToolBar {
-    top:calc(40px + 150px * 0.75);
+    top:calc((var(--size-toolbar) + 150px) * 0.75);
   }
 }
 @media (max-width: 1300px) {
@@ -151,7 +151,7 @@
     font-size: calc(20px * 0.6);
   }
   .PinToolBar {
-    top:calc(40px + 150px * 0.6);
+    top:calc((var(--size-toolbar) + 150px) * 0.6);
   }
 }
 @media (max-width: 960px) {
@@ -184,6 +184,6 @@
     font-size: calc(20px * 0.5);
   }
   .PinToolBar {
-    top:calc(40px + 150px * 0.5);
+    top:calc((var(--size-toolbar) + 150px) * 0.5);
   }
 }

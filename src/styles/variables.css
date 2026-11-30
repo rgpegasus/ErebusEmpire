@@ -44,7 +44,8 @@
   --color-button-rgb: 19, 21, 28;
 
   /* Sizes */
-  --size-topbar: 175px;
+  --size-topbar: 150px;
+  --size-toolbar: 40px;
 
   /* Fonts */
   --font-family-main: 'Montserrat', sans-serif;

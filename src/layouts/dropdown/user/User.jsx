@@ -21,6 +21,7 @@ import { usePresenceState } from "@services/social/presence"
 
 function UserDropdown() {
   const { toolBar } = useContext(UserContext)
+  const [show, setShow] = useState(false)
   const [editMode, setEditMode] = useState(false)
   const [menuVisible, setMenuVisible] = useState(false)
   const { pending } = usePresenceState()
@@ -32,6 +33,19 @@ function UserDropdown() {
     setEditMode(false)
     setMenuVisible(false)
   }
+  useEffect(() => {
+    const handleMouseMove = (e) => {
+      if (e.clientY <= 5) setShow(true)
+      if (e.clientY > 60) setShow(false)
+    }
+
+    window.addEventListener("mousemove", handleMouseMove)
+
+    return () => {
+      window.removeEventListener("mousemove", handleMouseMove)
+    }
+  }, [])
+
   useEffect(() => {
     const handleClickOutside = (event) => {
       if (isCropping === true) return
@@ -61,7 +75,7 @@ function UserDropdown() {
               onClick={() => setMenuVisible(false)}
             ></div>
             <div
-              className={`${styles.Container} ${menuVisible && styles.MenuVisible} ${toolBar && styles.PinToolBar}`}
+              className={`${styles.Container} ${menuVisible && styles.MenuVisible} ${(toolBar || show) && styles.PinToolBar}`}
               ref={userDropdownRef}
             >
               <ProfileEditor
@@ -69,7 +83,7 @@ function UserDropdown() {
                 setEditMode={setEditMode}
                 setIsCropping={setIsCropping}
               />
-              <div className={styles.Separation}></div>
+              <div className={`${styles.Separation} ${styles.FirstSeparation}`}></div>
               <Navigation
                 to="/erebus-empire/settings"
                 icon={<SettingsIcon />}
@@ -127,7 +141,6 @@ function UserDropdown() {
                 label="Soutenir"
                 onNavigate={() => setMenuVisible(false)}
               />
-              {/* <Navigation icon={LogOutIcon} label="Se déconnecter" onClick={() => {console.log('Déconnexion activée'); }} onNavigate={() => setMenuVisible(false)}/> */}
             </div>
           </OverlayPortal>
         )}

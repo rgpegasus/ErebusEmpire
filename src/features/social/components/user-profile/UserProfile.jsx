@@ -69,7 +69,7 @@ const UserProfile = ({ cover }) => {
                     </div>
                     <div>
                         <div className={styles.AnimeTitle}>{displayName}</div>
-                        <h2 className={styles.AltTitles}>{`${username} • DEV`}</h2>
+                        <h2 className={styles.AltTitles}>{`${username}`}</h2>
                     </div>
                     <div className={styles.EditIconContainer} ref={menuRef} onClick={() => setShowMenu((v) => !v)}>
                         <EditIcon className={styles.EditIcon}/>
