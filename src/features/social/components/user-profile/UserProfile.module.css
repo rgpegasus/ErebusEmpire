@@ -34,7 +34,7 @@
     align-items: center;
     gap: 50px;
     position: absolute;
-    top:0;
+    top:var(--size-toolbar);
     left:0;
 }
 .AnimeTitle {

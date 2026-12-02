@@ -21,7 +21,7 @@
 
 .Container {
   position: absolute;
-  top: calc(var(--size-globalbar));
+  top: var(--size-globalbar); 
   right: 50px;
   background-color: var(--color-secondary);
   color: var(--color-text-primary);
@@ -50,6 +50,7 @@
     box-shadow: calc(-2px * 0.75) calc(5px * 0.75) calc(10px * 0.75) var(--color-shadow);
     min-width: calc(140px * 0.75);
     right: calc(50px * 0.75);
+    top: calc(var(--size-topbar) * 0.75 + var(--size-toolbar));
   }
   .Separation {
     margin: calc(10px * 0.75) 0;
@@ -62,6 +63,7 @@
     box-shadow: calc(-2px * 0.6) calc(5px * 0.6) calc(10px * 0.6) var(--color-shadow);
     min-width: calc(140px * 0.6);
     right: calc(50px * 0.6);
+    top: calc(var(--size-topbar) * 0.6 + var(--size-toolbar));
   }
   .Separation {
     margin: calc(10px * 0.6) 0;
@@ -74,6 +76,7 @@
     box-shadow: calc(-2px * 0.5) calc(5px * 0.5) calc(10px * 0.5) var(--color-shadow);
     min-width: calc(140px * 0.5);
     right: calc(50px * 0.5);
+    top: calc(var(--size-topbar) * 0.5 + var(--size-toolbar));
   }
   .Separation {
     margin: calc(10px * 0.5) 0;

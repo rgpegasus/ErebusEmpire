@@ -26,12 +26,10 @@
   flex-direction: row;
 }
 .Container.Visible {
-  opacity: 1;
   top: 0;
 }
 .Container.Invisible {
-  top: calc(-1 * var(--size-toolbar));
-  opacity: 0;
+  top: calc(-1 * 40px);
 }
 .InputContainer {
   width: calc(100vw/1.75);

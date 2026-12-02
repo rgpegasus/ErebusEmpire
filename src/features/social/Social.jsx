@@ -12,14 +12,12 @@ const statusOf = (u) =>
   : ["anime", "scan"].includes(u.activity?.type) ? "watching" : "online"
 
 export const Social = () => {
-  const [searchUsersValue, setSearchUsersValue] = useState("")
-  const [users, setUsers] = useState(null)
   const [searchFriendsValue, setSearchFriendsValue] = useState("")
   const [friendsList, setFriendsList] = useState([])
   const [selectedType, setSelectedType] = useState("all")
   const [friendRequestsReceived, setFriendRequestsReceived] = useState([])
   const [friendRequestsSent, setFriendRequestsSent] = useState([])
-  const [showAddFriend, setShowAddFriend] = useState(false)
+  const [showAddFriend, setShowAddFriend] = useState(true)
   const load = useCallback(async () => {
     try {
       const rows = await social.list()

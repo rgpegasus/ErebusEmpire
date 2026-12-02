@@ -137,19 +137,4 @@
   font-weight: 400;
 }
 
-@media (max-width: 1920px) {
-  :root {
-    --size-globalbar: 152.5px
-  }
-}
-@media (max-width: 1300px) {
-  :root {
-    --size-globalbar: 130px
-  }
-}
-@media (max-width: 960px) {
-  :root {
-    --size-globalbar: 105px
-  }
-}
 

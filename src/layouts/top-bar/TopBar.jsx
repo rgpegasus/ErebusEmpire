@@ -4,7 +4,6 @@ import styles from "./TopBar.module.css"
 import LogoErebus from "./components/logo-erebus/LogoErebus"
 import SearchAnime from "@layouts/dropdown/search-anime/SearchAnime"
 import UserDropdown from "@layouts/dropdown/user/User"
-import { UserContext } from "@context/user-context/UserContext"
 
 function TopBar() {
   const location = useLocation()

@@ -107,7 +107,7 @@ export default function ToolBar() {
     root.setProperty(
       "--size-toolbar",
       (!toolBar && !show)
-        ? "0"
+        ? "0px"
         : "40px"
     )
   }, [toolBar, show])

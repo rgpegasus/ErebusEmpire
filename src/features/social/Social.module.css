@@ -78,3 +78,145 @@
 .FriendItemContainer {
 
 }
+
+@media (max-width: 1920px) {
+    .Container {
+        padding: 0 calc(50px * 0.75);
+    }
+    .MyFriendsContainer {
+        height: calc(60px * 0.75);
+        font-size: calc(30px * 0.75);
+    }
+    .MyFriendsGroup {
+        gap: calc(25px * 0.75);
+    }
+    .SocialIcon {
+        width: calc(50px * 0.75);
+        height: calc(50px * 0.75);
+    }
+    .ToolsContainer {
+        border-radius: calc(25px * 0.75);
+        border: calc(2px * 0.75) solid var(--color-separation);
+        height: calc(50px * 0.75);
+        gap: calc(15px * 0.75);
+        padding: calc(20px * 0.75);
+        font-size: calc(20px * 0.75);
+    }
+    .SearchIcon {
+        height: calc(25px * 0.75);
+        width: calc(25px * 0.75);
+    }
+    .SearchInput {
+        font-size: calc(20px * 0.75);
+    }
+    .ToolsContainer.Notification {
+        border: calc(2px * 0.75) solid var(--color-logo);
+    }
+    .FriendsListContainer {
+        gap: calc(50px * 0.75);
+        border-bottom: calc(2px * 0.75) solid var(--color-separation);
+    }
+    .FriendsListItem {
+        font-size: calc(20px * 0.75);
+        padding: calc(25px * 0.75) calc(50px * 0.75);
+        border-bottom: calc(3px * 0.75) solid transparent;
+    }
+    .FriendsListItem.Selected {
+        border-bottom: calc(3px * 0.75) solid var(--color-logo);
+    }
+
+}
+@media (max-width: 1300px) {
+    .Container {
+        padding: 0 calc(50px * 0.6);
+    }
+    .MyFriendsContainer {
+        height: calc(60px * 0.6);
+        font-size: calc(30px * 0.6);
+    }
+    .MyFriendsGroup {
+        gap: calc(25px * 0.6);
+    }
+    .SocialIcon {
+        width: calc(50px * 0.6);
+        height: calc(50px * 0.6);
+    }
+    .ToolsContainer {
+        border-radius: calc(25px * 0.6);
+        border: calc(2px * 0.6) solid var(--color-separation);
+        height: calc(50px * 0.6);
+        gap: calc(15px * 0.6);
+        padding: calc(20px * 0.6);
+        font-size: calc(20px * 0.6);
+    }
+    .SearchIcon {
+        height: calc(25px * 0.6);
+        width: calc(25px * 0.6);
+    }
+    .SearchInput {
+        font-size: calc(20px * 0.6);
+    }
+    .ToolsContainer.Notification {
+        border: calc(2px * 0.6) solid var(--color-logo);
+    }
+    .FriendsListContainer {
+        gap: calc(50px * 0.6);
+        border-bottom: calc(2px * 0.6) solid var(--color-separation);
+    }
+    .FriendsListItem {
+        font-size: calc(20px * 0.6);
+        padding: calc(25px * 0.6) calc(50px * 0.6);
+        border-bottom: calc(3px * 0.6) solid transparent;
+    }
+    .FriendsListItem.Selected {
+        border-bottom: calc(3px * 0.6) solid var(--color-logo);
+    }
+
+}
+@media (max-width: 960px) {
+    .Container {
+        padding: 0 calc(50px * 0.5);
+    }
+    .MyFriendsContainer {
+        height: calc(60px * 0.5);
+        font-size: calc(30px * 0.5);
+    }
+    .MyFriendsGroup {
+        gap: calc(25px * 0.5);
+    }
+    .SocialIcon {
+        width: calc(50px * 0.5);
+        height: calc(50px * 0.5);
+    }
+    .ToolsContainer {
+        border-radius: calc(25px * 0.5);
+        border: calc(2px * 0.5) solid var(--color-separation);
+        height: calc(50px * 0.5);
+        gap: calc(15px * 0.5);
+        padding: calc(20px * 0.5);
+        font-size: calc(20px * 0.5);
+    }
+    .SearchIcon {
+        height: calc(25px * 0.5);
+        width: calc(25px * 0.5);
+    }
+    .SearchInput {
+        font-size: calc(20px * 0.5);
+    }
+    .ToolsContainer.Notification {
+        border: calc(2px * 0.5) solid var(--color-logo);
+    }
+    .FriendsListContainer {
+        gap: calc(50px * 0.5);
+        border-bottom: calc(2px * 0.5) solid var(--color-separation);
+    }
+    .FriendsListItem {
+        font-size: calc(20px * 0.5);
+        padding: calc(25px * 0.5) calc(50px * 0.5);
+        border-bottom: calc(3px * 0.5) solid transparent;
+    }
+    .FriendsListItem.Selected {
+        border-bottom: calc(3px * 0.5) solid var(--color-logo);
+    }
+
+}
