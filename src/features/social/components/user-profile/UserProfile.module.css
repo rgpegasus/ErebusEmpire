@@ -82,7 +82,7 @@
 }
 .EditIconContainer {
     position: absolute;
-    top: var(--size-topbar);
+    top: var(--size-globalbar);
     right: 50px;
     background-color: var(--color-surface);
     height: 40px;
@@ -193,7 +193,6 @@
         right: calc(50px * 0.75);
         height: calc(40px * 0.75);
         width: calc(40px * 0.75);
-        top: calc(var(--size-topbar) * 0.75);
     }
     .EditIcon {
         height: calc(25px * 0.75);
@@ -264,7 +263,6 @@
         right: calc(50px * 0.6);
         height: calc(40px * 0.6);
         width: calc(40px * 0.6);
-        top: calc(var(--size-topbar) * 0.6);
     }
     .EditIcon {
         height: calc(25px * 0.6);
@@ -334,7 +332,6 @@
         right: calc(50px * 0.5);
         height: calc(40px * 0.5);
         width: calc(40px * 0.5);
-        top: calc(var(--size-topbar) * 0.5);
     }
     .EditIcon {
         height: calc(25px * 0.5);
@@ -354,14 +351,5 @@
         padding-bottom: calc(7px * 0.5);
         border-bottom: calc(1px * 0.5) solid var(--color-separation);
         font-size: calc(15px * 0.5);
-    }
-    .MyFriendsContainer {
-        height: calc(60px * 0.5);
-        gap: calc(25px * 0.5);
-        font-size: calc(30px * 0.5);
-    }
-    .SocialIcon {
-        width: calc(50px * 0.5);
-        height: calc(50px * 0.5);
     }
 }

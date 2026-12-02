@@ -1,10 +1,9 @@
 import React, { useContext, useState, useRef, useEffect } from "react";
 import styles from "./UserProfile.module.css"
-import { PlayIcon, AddIcon, ArrowIcon, SocialIcon, EditIcon } from "@utils/dispatchers/Icons"
+import { EditIcon } from "@utils/dispatchers/Icons"
 import { usePresenceState, setHidden } from "@services/social/presence"
 import { social } from "@services/social/socialRepository"
 import { supabase, getUserId } from "@services/supabase/Client"
-import ScrollTitle from '@components/scroll-title/ScrollTitle';
 import { UserContext } from '@context/user-context/UserContext';
 import EditImg from "@layouts/dropdown/user/components/profile-editor/components/edit-img/EditImg"
 const UserProfile = ({ cover }) => {
@@ -87,10 +86,6 @@ const UserProfile = ({ cover }) => {
                         )}
                     </div>
                     <input ref={fileRef} type="file" accept="image/*" hidden onChange={pickBanner} />
-                </div>
-                <div className={styles.MyFriendsContainer}>
-                    <SocialIcon className={styles.SocialIcon}/>
-                    Mes Amis
                 </div>
             </div>
             {cropSrc && (

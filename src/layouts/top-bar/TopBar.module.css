@@ -2,6 +2,7 @@
   position: fixed;
   top: 0;
   width: calc(100% - 12px);
+  top: var(--size-toolbar);
   height: var(--size-topbar);
   padding: 25px 50px;
   display: flex;
@@ -15,9 +16,7 @@
 .Container.full {
   width: 100%;
 }
-.PinToolBar {
-  top: var(--size-toolbar);
-}
+
 .Container::before {
   content: "";
   position: absolute;
@@ -55,21 +54,21 @@
 @media (max-width: 1920px) {
   .Container {
     width: calc(100% - 11px);
-    height: calc(var(--size-topbar) * 0.75);
     padding: calc(25px * 0.75) calc(50px * 0.75);
+    height: calc(var(--size-topbar) * 0.75);
   }
 }
 @media (max-width: 1300px) {
   .Container {
     width: calc(100% - 9px);
-    height: calc(var(--size-topbar) * 0.6);
     padding: calc(25px * 0.6) calc(50px * 0.6);
+    height: calc(var(--size-topbar) * 0.6);
   }
 }
 @media (max-width: 960px) {
   .Container {
     width: calc(100% - 8px);
-    height: calc(var(--size-topbar) * 0.5);
     padding: calc(25px * 0.5) calc(50px * 0.5);
+    height: calc(var(--size-topbar) * 0.5);
   }
 }

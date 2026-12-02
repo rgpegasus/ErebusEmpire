@@ -62,6 +62,8 @@ function createWindow(route = "/") {
   })
 
   mainWindow.maximize()
+  mainWindow.on("maximize", () => mainWindow.webContents.send("window-maximized", true))
+  mainWindow.on("unmaximize", () => mainWindow.webContents.send("window-maximized", false))
 
   mainWindow.once("ready-to-show", () => {
     mainWindow.show()
@@ -140,6 +142,7 @@ function setupMediaProtocol() {
 
 function registerWindowHandlers() {
   const win = () => mainWindow
+  ipcMain.handle("window-is-maximized", () => win()?.isMaximized())
   ipcMain.on("window-minimize", () => win()?.minimize())
   ipcMain.on("window-toggle-fullscreen", () => (win()?.isMaximized() ? win().unmaximize() : win()?.maximize()))
   ipcMain.on("window-close", () => app.quit())

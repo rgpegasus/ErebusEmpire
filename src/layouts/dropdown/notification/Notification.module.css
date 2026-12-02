@@ -13,7 +13,7 @@
 }
 .ResultContainer {
   background-color: rgba(var(--color-secondary-rgb), 0.75);
-  top: 150px;
+  top: var(--size-globalbar);
   overflow-y: auto; 
   position: fixed;
   right: 50px;
@@ -23,9 +23,6 @@
   box-shadow: -2px 5px 10px rgba(var(--color-shadow-rgb), 0.5);
   height: auto;
   max-height: 660px;
-}
-.PinToolBar {
-  top:calc(var(--size-toolbar) + 150px);
 }
 .ResultContainer::-webkit-scrollbar {
   width: 0;
@@ -90,7 +87,6 @@
 @media (max-width: 1920px) {
   .ResultContainer {
     right: calc(50px * 0.75);
-    top: calc(150px * 0.75);
     border-radius: calc(20px * 0.75);
     box-shadow: calc(-2px * 0.75) calc(5px * 0.75) calc(10px * 0.75) rgba(var(--color-shadow-rgb), 0.5);
     max-height: calc(660px * 0.75);
@@ -117,14 +113,10 @@
     margin-top: calc(5px * 0.75);
     font-size: calc(20px * 0.75);
   }
-  .PinToolBar {
-    top:calc((var(--size-toolbar) + 150px) * 0.75);
-  }
 }
 @media (max-width: 1300px) {
   .ResultContainer {
     right: calc(50px * 0.6);
-    top: calc(150px * 0.6);
     border-radius: calc(20px * 0.6);
     box-shadow: calc(-2px * 0.6) calc(5px * 0.6) calc(10px * 0.6) rgba(var(--color-shadow-rgb), 0.5);
     max-height: calc(660px * 0.6);
@@ -150,15 +142,11 @@
     margin-top: calc(5px * 0.6);
     font-size: calc(20px * 0.6);
   }
-  .PinToolBar {
-    top:calc((var(--size-toolbar) + 150px) * 0.6);
-  }
 }
 @media (max-width: 960px) {
   .ResultContainer {
     right: calc(50px * 0.5);
     border-radius: calc(20px * 0.5);
-    top: calc(150px * 0.5);
     box-shadow: calc(-2px * 0.5) calc(5px * 0.5) calc(10px * 0.5) rgba(var(--color-shadow-rgb), 0.5);
     max-height: calc(660px * 0.5);
   }
@@ -182,8 +170,5 @@
   .EpisodeTitle {
     margin-top: calc(5px * 0.5);
     font-size: calc(20px * 0.5);
-  }
-  .PinToolBar {
-    top:calc((var(--size-toolbar) + 150px) * 0.5);
   }
 }

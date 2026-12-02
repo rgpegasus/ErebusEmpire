@@ -26,7 +26,6 @@ import {
   PiClockCounterClockwiseBold,
   PiPushPinSimpleBold,
   PiPushPinSimpleSlashBold,
-
 } from "react-icons/pi";
 import { 
   BsHourglassSplit 
@@ -41,6 +40,7 @@ import {
   Palette
 } from "lucide-react";
 import { SlGrid } from "react-icons/sl";
+import { AiOutlineUsergroupAdd } from "react-icons/ai";
 import ErebusIconSvg from "@resources/pictures/ErebusIcon.svg?react";
 import ErebusIconTitleSvg from '@resources/pictures/ErebusIconTitle.svg?react';
 import AddIconSvg from '@resources/pictures/AddIcon.svg?react';
@@ -87,5 +87,6 @@ export const PinIcon = (props) => <PiPushPinSimpleBold {...props} />;
 export const UnpinIcon = (props) => <PiPushPinSimpleSlashBold {...props} />;
 export const ScanIcon = (props) => <ScanIconSvg {...props} />
 export const EditIcon = (props) => <MdModeEditOutline  {...props} />
+export const AddUserIcon = (props) => <AiOutlineUsergroupAdd {...props} />;
 
 

@@ -13,7 +13,7 @@ const SEND = new Set([
   "open-devtools", "close-devtools", "set-fullscreen",
   "window-minimize", "window-toggle-fullscreen", "window-close",
 ])
-const LISTEN = new Set(["download-progress", "deep-link"])
+const LISTEN = new Set(["download-progress", "deep-link", "window-maximized"])
 
 const guard = (set, channel) => {
   if (!set.has(channel)) throw new Error(`Canal IPC refusé : ${channel}`)
@@ -38,7 +38,8 @@ contextBridge.exposeInMainWorld("api", {
   },
   window: {
     minimize: () => ipcRenderer.send("window-minimize"),
+  isMaximized: () => ipcRenderer.invoke("window-is-maximized"),
     toggleFullScreen: () => ipcRenderer.send("window-toggle-fullscreen"),
     close: () => ipcRenderer.send("window-close"),
-  },
+},
 })

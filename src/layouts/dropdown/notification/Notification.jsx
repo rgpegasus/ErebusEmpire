@@ -7,7 +7,6 @@ import ImgLoader from '@components/img-loader/ImgLoader';
 import styles from './Notification.module.css';
 import { UserContext } from '@context/user-context/UserContext';
 const NotificationDropdown = ({ icon }) => {
-  const { toolBar } = useContext(UserContext);
   const [notif, setNotif] = useState(localStorage.getItem('notif') || 'on');
 
   useEffect(() => {
@@ -27,15 +26,7 @@ const NotificationDropdown = ({ icon }) => {
   const { withLoading } = useLoader();
   const iconRef = useRef(null);
   const navigate = useNavigate();
-  const [show, setShow] = useState(false);
-  useEffect(() => {
-    const handleMouseMove = (e) => {
-      if (e.clientY <= 5) setShow(true)
-      if (e.clientY > 60) setShow(false)
-    }
-    window.addEventListener("mousemove", handleMouseMove)
-    return () => window.removeEventListener("mousemove", handleMouseMove)
-  }, [])
+
   useEffect(() => {
     notifVisibleRef.current = notifVisible;
   }, [notifVisible]);
@@ -107,7 +98,7 @@ const NotificationDropdown = ({ icon }) => {
 
       {notifVisible && notif === "on" ? (
         <div
-          className={`${styles.ResultContainer} ${toolBar || show ? styles.PinToolBar : ""}`}
+          className={styles.ResultContainer}
           ref={notifiedEpisodesRef}
         >
           {notifiedEpisodes?.length > 0 ? (

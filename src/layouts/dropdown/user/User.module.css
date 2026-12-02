@@ -21,7 +21,7 @@
 
 .Container {
   position: absolute;
-  top: calc(var(--size-topbar));
+  top: calc(var(--size-globalbar));
   right: 50px;
   background-color: var(--color-secondary);
   color: var(--color-text-primary);
@@ -36,9 +36,6 @@
 .MenuVisible {
   opacity: 1;
 }
-.PinToolBar {
-  top: calc(var(--size-toolbar) + var(--size-topbar));
-}
 .Separation {
   width: 100%;
   margin: 10px 0;
@@ -52,11 +49,7 @@
     border-radius: calc(20px * 0.75);
     box-shadow: calc(-2px * 0.75) calc(5px * 0.75) calc(10px * 0.75) var(--color-shadow);
     min-width: calc(140px * 0.75);
-    top: calc(var(--size-topbar) * 0.75);
     right: calc(50px * 0.75);
-  }
-  .PinToolBar {
-    top: calc(var(--size-toolbar) + var(--size-topbar) * 0.75);
   }
   .Separation {
     margin: calc(10px * 0.75) 0;
@@ -68,11 +61,7 @@
     border-radius: calc(20px * 0.6);
     box-shadow: calc(-2px * 0.6) calc(5px * 0.6) calc(10px * 0.6) var(--color-shadow);
     min-width: calc(140px * 0.6);
-    top: calc(var(--size-topbar) * 0.6);
     right: calc(50px * 0.6);
-  }
-  .PinToolBar {
-    top: calc(var(--size-toolbar) + var(--size-topbar) * 0.6);
   }
   .Separation {
     margin: calc(10px * 0.6) 0;
@@ -84,11 +73,7 @@
     border-radius: calc(20px * 0.5);
     box-shadow: calc(-2px * 0.5) calc(5px * 0.5) calc(10px * 0.5) var(--color-shadow);
     min-width: calc(140px * 0.5);
-    top: calc(var(--size-topbar) * 0.5);
     right: calc(50px * 0.5);
-  }
-  .PinToolBar {
-    top: calc(var(--size-toolbar) + var(--size-topbar) * 0.5);
   }
   .Separation {
     margin: calc(10px * 0.5) 0;

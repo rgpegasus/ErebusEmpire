@@ -7,10 +7,8 @@ import UserDropdown from "@layouts/dropdown/user/User"
 import { UserContext } from "@context/user-context/UserContext"
 
 function TopBar() {
-  const { toolBar } = useContext(UserContext)
   const location = useLocation()
 
-  const [show, setShow] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
 
   useEffect(() => {
@@ -58,29 +56,9 @@ function TopBar() {
     }
   }, [location.pathname])
 
-  useEffect(() => {
-    const handleMouseMove = (e) => {
-      if (e.clientY <= 5) setShow(true)
-      if (e.clientY > 60) setShow(false)
-    }
-
-    window.addEventListener("mousemove", handleMouseMove)
-
-    return () => {
-      window.removeEventListener("mousemove", handleMouseMove)
-    }
-  }, [])
-
   return (
-    <div
-      className={`
-        ${styles.Container}
-        ${!isScrolled ? styles.full : ""}
-        ${(toolBar || show) ? styles.PinToolBar : ""}
-      `}
-    >
+    <div className={`${styles.Container} ${!isScrolled ? styles.full : ""}`}>
       <LogoErebus />
-
       <div className={styles.Categories}>
         <SearchAnime />
         <UserDropdown />
