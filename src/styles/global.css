@@ -1,65 +1,63 @@
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  user-select: none;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
 }
 body {
-  background-color: var(--color-background);
+    background-color: var(--color-background);
 }
 
 .MainPage {
-  overflow-y: auto;
-  overflow-x: hidden;
-  width: 100vw;
-  height: 100vh;
-  position: fixed;
+    overflow-y: auto;
+    overflow-x: hidden;
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
 }
 
 .MainPage::-webkit-scrollbar {
-  width: 12px;
-  transition: all ease 0.3;
+    width: 12px;
+    transition: all ease 0.3;
 }
 .MainPage::-webkit-scrollbar-track {
-  background-color: rgba(var(--color-primary-rgb), 0.8);
-  border-radius: 0 0 7px 7px;
+    background-color: rgba(var(--color-primary-rgb), 0.8);
+    border-radius: 0 0 7px 7px;
 }
 .MainPage::-webkit-scrollbar-thumb {
-  background-color: var(--color-logo);
-  border-radius: 7px;
-  cursor: grab;
-  border: 2px solid var(--color-secondary);
+    background-color: var(--color-logo);
+    border-radius: 7px;
+    cursor: grab;
+    border: 2px solid var(--color-secondary);
 }
 .MainPage::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(153, 110, 53, 0.75);
+    background-color: rgba(153, 110, 53, 0.75);
 }
 .Space {
-  height: 50px;
+    height: 50px;
 }
 
 @media (max-width: 1920px) {
-  .MainPage::-webkit-scrollbar {
-    width: 11px;
-  }
-  .Space {
-    height: 43px;
-  }
+    .MainPage::-webkit-scrollbar {
+        width: 11px;
+    }
+    .Space {
+        height: 43px;
+    }
 }
 @media (max-width: 1300px) {
-  .MainPage::-webkit-scrollbar {
-    width: 9px;
-  }
-  .Space {
-    height: 36px;
-  }
+    .MainPage::-webkit-scrollbar {
+        width: 9px;
+    }
+    .Space {
+        height: 36px;
+    }
 }
 @media (max-width: 960px) {
-  .MainPage::-webkit-scrollbar {
-    width: 8px;
-  }
-  .Space {
-    height: 30px;
-  }
+    .MainPage::-webkit-scrollbar {
+        width: 8px;
+    }
+    .Space {
+        height: 30px;
+    }
 }
-
-

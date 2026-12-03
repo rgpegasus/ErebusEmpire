@@ -1,15 +1,17 @@
 .Overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.855);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 0;
-  transition: all ease 0.1s;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+    transition: all ease 0.1s;
 }
 .Container {
     width: 500px;

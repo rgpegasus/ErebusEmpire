@@ -1,140 +1,138 @@
 :root {
-  /* Logo */
-  --color-logo: #be873d;
-  --color-logo-rgb: 153, 110, 53;
+    /* Logo */
+    --color-logo: #be873d;
+    --color-logo-rgb: 153, 110, 53;
 
-  /* Primary */
-  --color-primary: #030508;
-  --color-primary-rgb: 3, 5, 8;
+    /* Primary */
+    --color-primary: #030508;
+    --color-primary-rgb: 3, 5, 8;
 
-  /* Secondary */
-  --color-secondary: #13151c;
-  --color-secondary-rgb: 19, 21, 28;
+    /* Secondary */
+    --color-secondary: #13151c;
+    --color-secondary-rgb: 19, 21, 28;
 
-  /* Background */
-  --color-background: #0b0c10;
-  --color-background-rgb: 11, 12, 16;
+    /* Background */
+    --color-background: #0b0c10;
+    --color-background-rgb: 11, 12, 16;
 
-  /* Separation */
-  --color-separation: #424242;
-  --color-separation-rgb: 66, 66, 66;
+    /* Separation */
+    --color-separation: #424242;
+    --color-separation-rgb: 66, 66, 66;
 
-  /* Surface */
-  --color-surface: #525151;
-  --color-surface-rgb: 82, 81, 81;
+    /* Surface */
+    --color-surface: #525151;
+    --color-surface-rgb: 82, 81, 81;
 
-  /* Text Primary */
-  --color-text-primary: #d1d7e0;
-  --color-text-primary-rgb: 209, 215, 224;
+    /* Text Primary */
+    --color-text-primary: #d1d7e0;
+    --color-text-primary-rgb: 209, 215, 224;
 
-  /* Text Secondary */
-  --color-text-secondary: #fff;
-  --color-text-secondary-rgb: 255, 255, 255;
+    /* Text Secondary */
+    --color-text-secondary: #fff;
+    --color-text-secondary-rgb: 255, 255, 255;
 
-  /* Shadow */
-  --color-shadow: #07050a;
-  --color-shadow-rgb: 7, 5, 10;
+    /* Shadow */
+    --color-shadow: #07050a;
+    --color-shadow-rgb: 7, 5, 10;
 
-  /* Toolbar */
-  --color-toolbar: #ce9595;
-  --color-toolbar-rgb: 206, 149, 149;
+    /* Toolbar */
+    --color-toolbar: #ce9595;
+    --color-toolbar-rgb: 206, 149, 149;
 
-  /* Button */
-  --color-button: #13151c;
-  --color-button-rgb: 19, 21, 28;
+    /* Button */
+    --color-button: #13151c;
+    --color-button-rgb: 19, 21, 28;
 
-  /* Sizes */
-  --size-topbar: 150px;
-  --size-toolbar: 40px;
-  --size-globalbar : 150px;
+    /* Sizes */
+    --size-topbar: 150px;
+    --size-toolbar: 40px;
+    --size-globalbar: 150px;
 
-  /* Fonts */
-  --font-family-main: 'Montserrat', sans-serif;
-  --font-family-secondary: 'Inter', sans-serif;
-  --extra-bold: 800;
-  --bold: 700;
-  --semi-bold: 600;
-  --medium: 500;
-  --regular: 400;
+    /* Fonts */
+    --font-family-main: "Montserrat", sans-serif;
+    --font-family-secondary: "Inter", sans-serif;
+    --extra-bold: 800;
+    --bold: 700;
+    --semi-bold: 600;
+    --medium: 500;
+    --regular: 400;
 }
 
 :root.light-theme {
-  /* Primary */
-  --color-primary: #dcdcdc;
-  --color-primary-rgb: 220, 220, 220;
+    /* Primary */
+    --color-primary: #dcdcdc;
+    --color-primary-rgb: 220, 220, 220;
 
-  /* Secondary */
-  --color-secondary: #e9e3e3;
-  --color-secondary-rgb: 233, 227, 227;
+    /* Secondary */
+    --color-secondary: #e9e3e3;
+    --color-secondary-rgb: 233, 227, 227;
 
-  /* Background */
-  --color-background: #d2d2d2;
-  --color-background-rgb: 210, 210, 210;
+    /* Background */
+    --color-background: #d2d2d2;
+    --color-background-rgb: 210, 210, 210;
 
-  /* Separation */
-  --color-separation: #ad9d9d;
-  --color-separation-rgb: 173, 157, 157;
+    /* Separation */
+    --color-separation: #ad9d9d;
+    --color-separation-rgb: 173, 157, 157;
 
-  /* Surface */
-  --color-surface: #dadada;
-  --color-surface-rgb: 218, 218, 218;
+    /* Surface */
+    --color-surface: #dadada;
+    --color-surface-rgb: 218, 218, 218;
 
-  /* Text Primary */
-  --color-text-primary: #1a1a1a;
-  --color-text-primary-rgb: 26, 26, 26;
+    /* Text Primary */
+    --color-text-primary: #1a1a1a;
+    --color-text-primary-rgb: 26, 26, 26;
 
-  /* Text Secondary */
-  --color-text-secondary: #000;
-  --color-text-secondary-rgb: 1, 1, 1;
+    /* Text Secondary */
+    --color-text-secondary: #000;
+    --color-text-secondary-rgb: 1, 1, 1;
 
-  /* Shadow */
-  --color-shadow: #989696;
-  --color-shadow-rgb: 152, 150, 150;
+    /* Shadow */
+    --color-shadow: #989696;
+    --color-shadow-rgb: 152, 150, 150;
 
-  /* Toolbar */
-  --color-toolbar: #dc9696;
-  --color-toolbar-rgb: 220, 150, 150;
-  
+    /* Toolbar */
+    --color-toolbar: #dc9696;
+    --color-toolbar-rgb: 220, 150, 150;
+
     /* Button */
-  --color-button: #000;
-  --color-button-rgb: 255, 255, 255;
+    --color-button: #000;
+    --color-button-rgb: 255, 255, 255;
 }
 
 @font-face {
-  font-family: 'Montserrat';
-  src: url('@resources/fonts/montserrat/ExtraBold.ttf') format('truetype');
-  font-weight: 800;
+    font-family: "Montserrat";
+    src: url("@resources/fonts/montserrat/ExtraBold.ttf") format("truetype");
+    font-weight: 800;
 }
 @font-face {
-  font-family: 'Montserrat';
-  src: url('@resources/fonts/montserrat/Bold.ttf') format('truetype');
-  font-weight: 700;
+    font-family: "Montserrat";
+    src: url("@resources/fonts/montserrat/Bold.ttf") format("truetype");
+    font-weight: 700;
 }
 @font-face {
-  font-family: 'Montserrat';
-  src: url('@resources/fonts/montserrat/SemiBold.ttf') format('truetype');
-  font-weight: 600;
+    font-family: "Montserrat";
+    src: url("@resources/fonts/montserrat/SemiBold.ttf") format("truetype");
+    font-weight: 600;
 }
 @font-face {
-  font-family: 'Montserrat';
-  src: url('@resources/fonts/montserrat/Medium.ttf') format('truetype');
-  font-weight: 500;
+    font-family: "Montserrat";
+    src: url("@resources/fonts/montserrat/Medium.ttf") format("truetype");
+    font-weight: 500;
 }
 @font-face {
-  font-family: 'Montserrat';
-  src: url('@resources/fonts/montserrat/Regular.ttf') format('truetype');
-  font-weight: 400;
+    font-family: "Montserrat";
+    src: url("@resources/fonts/montserrat/Regular.ttf") format("truetype");
+    font-weight: 400;
 }
 @font-face {
-  font-family: 'Montserrat';
-  src: url('@resources/fonts/montserrat/Light.ttf') format('truetype');
-  font-weight: 300;
+    font-family: "Montserrat";
+    src: url("@resources/fonts/montserrat/Light.ttf") format("truetype");
+    font-weight: 300;
 }
 
 @font-face {
-  font-family: 'Inter';
-  src: url('@resources/fonts/inter/Medium.ttf') format('truetype');
-  font-weight: 400;
+    font-family: "Inter";
+    src: url("@resources/fonts/inter/Medium.ttf") format("truetype");
+    font-weight: 400;
 }
-
-

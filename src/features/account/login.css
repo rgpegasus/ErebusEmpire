@@ -1,248 +1,272 @@
-body, html {
-  margin: 0;
-  padding: 0;
-  font-family: var(--font-family-main);
-  background-color: var(--color-background);
-  color: var(--color-text-primary);
-  height: 100%;
+body,
+html {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family-main);
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    height: 100%;
 }
 
 .login-page {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 100vh;
-  background: radial-gradient(circle at center, var(--color-secondary), black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: radial-gradient(
+        circle at center,
+        var(--color-secondary),
+        black
+    );
 }
 .gradient-overlay {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background: radial-gradient(circle at center, var(--color-secondary), rgba(0, 0, 0, 0));
-  opacity: 0.5; 
-  pointer-events: none;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: radial-gradient(
+        circle at center,
+        var(--color-secondary),
+        rgba(0, 0, 0, 0)
+    );
+    opacity: 0.5;
+    pointer-events: none;
 }
 
 .login-form {
-  z-index: 1;
-  background: var(--color-secondary);
-  opacity: 0.9;
-  padding: 40px;
-  border-radius: 10px;
-  width: 100%;
-  max-width: 400px;
-  box-shadow: 0 0 30px var(--color-shadow);
-  color: var(--color-text-primary);
+    z-index: 1;
+    background: var(--color-secondary);
+    opacity: 0.9;
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 0 30px var(--color-shadow);
+    color: var(--color-text-primary);
 }
 
 .title {
-  font-size: 2rem;
-  text-align: center;
-  margin-bottom: 10px;
-  color: var(--color-logo);
-  letter-spacing: 2px;
-  font-weight: var(--extra-bold);
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 10px;
+    color: var(--color-logo);
+    letter-spacing: 2px;
+    font-weight: var(--extra-bold);
 }
 
 form h2 {
-  text-align: center;
-  margin-bottom: 20px;
-  font-weight: var(--bold);
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: var(--bold);
 }
 
 input[type="email"],
 input[type="password"],
 .password-wrapper input {
-  width: 100%;
-  padding: 12px;
-  background: var(--color-surface);
-  border: 1px solid var(--color-separation);
-  border-radius: 5px;
-  color: var(--color-text-primary);
-  font-size: 1rem;
+    width: 100%;
+    padding: 12px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-separation);
+    border-radius: 5px;
+    color: var(--color-text-primary);
+    font-size: 1rem;
 }
 
 input[type="email"] {
-  margin-bottom: 12px;
+    margin-bottom: 12px;
 }
 
 .password-wrapper {
-  position: relative;
-  margin-bottom: 16px;
+    position: relative;
+    margin-bottom: 16px;
 }
 
 .toggle-icon {
-  position: absolute;
-  right: 12px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--color-text-primary);
-  cursor: pointer;
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-text-primary);
+    cursor: pointer;
 }
 
 .btn {
-  width: 100%;
-  padding: 12px;
-  border-radius: 5px;
-  font-size: 1rem;
-  margin-top: 8px;
-  cursor: pointer;
-  transition: 0.2s ease;
-  font-weight: var(--bold);
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-top: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    font-weight: var(--bold);
 }
 
 .btn.primary {
-  background: var(--color-logo);
-  border: none;
-  color: white;
+    background: var(--color-logo);
+    border: none;
+    color: white;
 }
 
 .btn.primary:hover {
-  background: #b37d3e; /* version plus claire du logo-color */
+    background: #b37d3e; /* version plus claire du logo-color */
 }
 
 .btn.secondary {
-  background: var(--color-separation);
-  color: white;
-  border: none;
+    background: var(--color-separation);
+    color: white;
+    border: none;
 }
 
 .btn.secondary:hover {
-  background: #5a5a5a;
+    background: #5a5a5a;
 }
 
 .btn.tertiary {
-  background: none;
-  color: var(--color-surface);
-  border: 1px solid var(--color-separation);
+    background: none;
+    color: var(--color-surface);
+    border: 1px solid var(--color-separation);
 }
 
 .btn.tertiary:hover {
-  background: var(--color-surface);
-  color: white;
+    background: var(--color-surface);
+    color: white;
 }
 
 .options {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 10px;
-  font-size: 0.85rem;
-  color: var(--color-text-primary);
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 0.85rem;
+    color: var(--color-text-primary);
 }
 
 .options label {
-  display: flex;
-  gap: 10px;
-  white-space: nowrap;
+    display: flex;
+    gap: 10px;
+    white-space: nowrap;
 }
 
 .options a {
-  color: var(--color-text-primary);
-  text-decoration: none;
+    color: var(--color-text-primary);
+    text-decoration: none;
 }
 
 .options a:hover {
-  text-decoration: underline;
+    text-decoration: underline;
 }
 
 .actions {
-  margin-top: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .bg-image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 0;
-  object-position: bottom;
-  pointer-events: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    object-position: bottom;
+    pointer-events: none;
 }
 
+@media (max-width: 1920px) {
+    .login-form {
+        max-width: 280px; /* Réduit encore plus */
+        padding: 20px; /* Moins de padding */
+    }
 
-@media (max-width:1920px) {
-  .login-form {
-    max-width: 280px; /* Réduit encore plus */
-    padding: 20px; /* Moins de padding */
-  }
+    .title {
+        font-size: 22px; /* Taille plus petite */
+        margin-bottom: 6px;
+    }
 
-  .title {
-    font-size: 22px; /* Taille plus petite */
-    margin-bottom: 6px;
-  }
+    form h2 {
+        font-size: 14px; /* Taille de sous-titre plus petite */
+        margin-bottom: 12px;
+    }
 
-  form h2 {
-    font-size: 14px; /* Taille de sous-titre plus petite */
-    margin-bottom: 12px;
-  }
+    .btn {
+        font-size: 13px; /* Réduction des boutons */
+        padding: 8px;
+    }
 
-  .btn {
-    font-size: 13px; /* Réduction des boutons */
-    padding: 8px;
-  }
-
-  input[type="email"],
-  input[type="password"],
-  .password-wrapper input {
-    font-size: 14px; /* Réduit un peu plus la taille des champs */
-    padding: 8px;
-  }
+    input[type="email"],
+    input[type="password"],
+    .password-wrapper input {
+        font-size: 14px; /* Réduit un peu plus la taille des champs */
+        padding: 8px;
+    }
 }
 
 @media (max-width: 1200px) {
-  .login-form {
-    max-width: 90%; /* Utilisation du maximum, mais toujours limité */
-    padding: 16px; /* Encore moins de padding */
-  }
+    .login-form {
+        max-width: 90%; /* Utilisation du maximum, mais toujours limité */
+        padding: 16px; /* Encore moins de padding */
+    }
 
-  .title {
-    font-size: 18px; /* Encore plus petit */
-    margin-bottom: 4px;
-  }
+    .title {
+        font-size: 18px; /* Encore plus petit */
+        margin-bottom: 4px;
+    }
 
-  form h2 {
-    font-size: 13px; /* Taille très réduite */
-    margin-bottom: 10px;
-  }
+    form h2 {
+        font-size: 13px; /* Taille très réduite */
+        margin-bottom: 10px;
+    }
 
-  input[type="email"],
-  input[type="password"],
-  .password-wrapper input {
-    padding: 6px; /* Champs de saisie plus petits */
-    font-size: 12px; /* Réduit encore plus la taille du texte */
-  }
+    input[type="email"],
+    input[type="password"],
+    .password-wrapper input {
+        padding: 6px; /* Champs de saisie plus petits */
+        font-size: 12px; /* Réduit encore plus la taille du texte */
+    }
 
-  .btn {
-    padding: 6px; /* Boutons plus compacts */
-    font-size: 12px; /* Plus petit */
-  }
+    .btn {
+        padding: 6px; /* Boutons plus compacts */
+        font-size: 12px; /* Plus petit */
+    }
 
-  .options {
-    flex-direction: column;
-    gap: 4px;
-    font-size: 10px; /* Taille texte très réduite */
-    align-items: flex-start;
-  }
-.options label {
-font-size: 10px;
-}
+    .options {
+        flex-direction: column;
+        gap: 4px;
+        font-size: 10px; /* Taille texte très réduite */
+        align-items: flex-start;
+    }
+    .options label {
+        font-size: 10px;
+    }
 
-.Testyi {
-font-size: 1px;
-}
+    .Testyi {
+        font-size: 1px;
+    }
 
-  .actions {
-    gap: 6px;
-    margin-top: 12px;
-  }
+    .actions {
+        gap: 6px;
+        margin-top: 12px;
+    }
 }
 
 /* Messages d'erreur / d'info du formulaire */
-.login-message { margin: 0 0 12px; padding: 10px 12px; border-radius: 8px; font-size: 0.9rem; }
-.login-message.error { background: rgba(220, 53, 69, 0.15); color: #ff8a95; }
-.login-message.info { background: rgba(80, 160, 255, 0.15); color: #9ccaff; }
-.password-wrapper .toggle-icon { background: none; border: 0; cursor: pointer; color: inherit; }
+.login-message {
+    margin: 0 0 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+.login-message.error {
+    background: rgba(220, 53, 69, 0.15);
+    color: #ff8a95;
+}
+.login-message.info {
+    background: rgba(80, 160, 255, 0.15);
+    color: #9ccaff;
+}
+.password-wrapper .toggle-icon {
+    background: none;
+    border: 0;
+    cursor: pointer;
+    color: inherit;
+}

@@ -1,7 +1,7 @@
 .ThemeContainer {
     z-index: 1;
-    position: fixed; 
-    top:calc(var(--size-topbar) + 15px);
+    position: fixed;
+    top: calc(var(--size-topbar) + 15px);
     right: 50px;
     background-color: var(--color-secondary);
     width: 450px;
@@ -13,13 +13,13 @@
     justify-content: space-between;
 }
 .BackButton {
-  color: var(--color-text-primary);
-  cursor: pointer;
-  width: 25px;
-  height: 25px;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    width: 25px;
+    height: 25px;
 }
 .BackButton:hover {
-  color: var(--color-logo);
+    color: var(--color-logo);
 }
 .Title {
     font-size: 16px;
@@ -85,7 +85,7 @@
 }
 .NameAspectContainer {
     position: absolute;
-    top:83px;
+    top: 83px;
     background-color: var(--color-background);
     padding: 10px;
     font-size: 14px;
@@ -127,7 +127,7 @@
     border: 1px solid var(--color-separation);
     gap: 4px;
     padding: 10px;
-    gap:10px
+    gap: 10px;
 }
 .ActiveColor {
     width: 30px;
@@ -153,7 +153,7 @@
     color: var(--color-logo);
 }
 .SaveButton {
-    color: #E6EAF0;
+    color: #e6eaf0;
     background-color: var(--color-logo);
     text-align: center;
     padding: 10px;
@@ -174,13 +174,13 @@
     display: inline-block;
     width: 42px;
     height: 23px;
-  }
-  .Switch input {
+}
+.Switch input {
     opacity: 0;
     width: 0;
     height: 0;
-  }
-  .Slider {
+}
+.Slider {
     background-color: var(--color-background);
     border-radius: 34px;
     box-shadow: -2px 5px 10px var(--color-shadow);
@@ -188,13 +188,12 @@
     cursor: pointer;
     inset: 0;
     transition: background-color 0.3s;
-  }
-  .Switch input:checked + .Slider {
+}
+.Switch input:checked + .Slider {
     background-color: var(--color-logo);
-  }
-  
-  
-  .Slider .Icon {
+}
+
+.Slider .Icon {
     position: absolute;
     top: 50%;
     left: 2px;
@@ -209,275 +208,275 @@
     justify-content: center;
     transition: left 0.3s;
     color: var(--color-background);
-  }
-  .Switch input:checked + .Slider .Icon {
+}
+.Switch input:checked + .Slider .Icon {
     left: 20px;
     background: var(--color-text-primary);
-  }
+}
 
 @media (max-width: 1920px) {
-  .ThemeContainer {
-    top:calc((var(--size-topbar) + 15px) * 0.75);
-    right:  calc(50px * 0.75);
-    width: calc(450px * 0.75);
-    box-shadow:  0 0  calc(20px * 0.75) var(--color-shadow);
-    padding:  calc(40px * 0.75)  calc(50px * 0.75);
-    border-radius:  calc(20px * 0.75);
-}
-.BackButton {
-  width:  calc(25px * 0.75);
-  height:  calc(25px * 0.75);
-}
-.Title {
-    font-size:  calc(16px * 0.75);
-}
-.ItemContainer {
-    margin-top:  calc(20px * 0.75);
-    gap:  calc(15px * 0.75);
-}
-.TitleItem {
-    font-size:  calc(15px * 0.75);
-}
-.AspectContainer {
-    border-radius:  calc(7px * 0.75);
-    border:  calc(1px * 0.75) solid var(--color-separation);
-    gap:  calc(4px * 0.75);
-    padding:  calc(4px * 0.75);
-}
+    .ThemeContainer {
+        top: calc((var(--size-topbar) + 15px) * 0.75);
+        right: calc(50px * 0.75);
+        width: calc(450px * 0.75);
+        box-shadow: 0 0 calc(20px * 0.75) var(--color-shadow);
+        padding: calc(40px * 0.75) calc(50px * 0.75);
+        border-radius: calc(20px * 0.75);
+    }
+    .BackButton {
+        width: calc(25px * 0.75);
+        height: calc(25px * 0.75);
+    }
+    .Title {
+        font-size: calc(16px * 0.75);
+    }
+    .ItemContainer {
+        margin-top: calc(20px * 0.75);
+        gap: calc(15px * 0.75);
+    }
+    .TitleItem {
+        font-size: calc(15px * 0.75);
+    }
+    .AspectContainer {
+        border-radius: calc(7px * 0.75);
+        border: calc(1px * 0.75) solid var(--color-separation);
+        gap: calc(4px * 0.75);
+        padding: calc(4px * 0.75);
+    }
 
-.AspectItem {
-    border-radius:  calc(7px * 0.75);
-    border:  calc(1px * 0.75) solid transparent;
-}
+    .AspectItem {
+        border-radius: calc(7px * 0.75);
+        border: calc(1px * 0.75) solid transparent;
+    }
 
-.AspectItem.Selected {
-    border-radius:  calc(7px * 0.75);
-    border:  calc(1px * 0.75) solid var(--color-separation);
-}
-.NameAspectContainer {
-    top: calc(83px * 0.75);
-    padding:  calc(10px * 0.75);
-    font-size:  calc(14px * 0.75);
-    border-radius:  calc(7px * 0.75);
-    border:  calc(1px * 0.75) solid var(--color-separation);
-    box-shadow:  calc(-2px * 0.75)  calc(5px * 0.75)  calc(10px * 0.75) var(--color-shadow);
-}
-.AspectIcon {
-    width:  calc(20px * 0.75);
-    height:  calc(20px * 0.75);
-    margin:  calc(10px * 0.75) auto;
-}
-.ItemTitleContainer {
-    gap:  calc(15px * 0.75);
-}
+    .AspectItem.Selected {
+        border-radius: calc(7px * 0.75);
+        border: calc(1px * 0.75) solid var(--color-separation);
+    }
+    .NameAspectContainer {
+        top: calc(83px * 0.75);
+        padding: calc(10px * 0.75);
+        font-size: calc(14px * 0.75);
+        border-radius: calc(7px * 0.75);
+        border: calc(1px * 0.75) solid var(--color-separation);
+        box-shadow: calc(-2px * 0.75) calc(5px * 0.75) calc(10px * 0.75)
+            var(--color-shadow);
+    }
+    .AspectIcon {
+        width: calc(20px * 0.75);
+        height: calc(20px * 0.75);
+        margin: calc(10px * 0.75) auto;
+    }
+    .ItemTitleContainer {
+        gap: calc(15px * 0.75);
+    }
 
-.ColorPicker :global(.react-colorful) {
-    height:  calc(200px * 0.75);
-}
-.ColorToolsContainer {
-    background-color: var(--color-secondary);
-    border-radius:  calc(7px * 0.75);
-    border:  calc(1px * 0.75) solid var(--color-separation);
-    gap:  calc(4px * 0.75);
-    padding:  calc(10px * 0.75);
-    gap:  calc(10px * 0.75);
-}
-.ActiveColor {
-    width:  calc(30px * 0.75);
-    height:  calc(30px * 0.75);
-    border:  calc(1px * 0.75) solid var(--color-separation);
-}
-.HexInput {
-    font-size:  calc(16px * 0.75);
-    letter-spacing:  calc(0.5px * 0.75);
-}
-.PipetteButton {
-    width:  calc(17px * 0.75);
-    height:  calc(17px * 0.75);
-}
-.SaveButton {
-    padding:  calc(10px * 0.75);
-    font-size:  calc(15px * 0.75);
-    letter-spacing:  calc(1px * 0.75);
-    border-radius:  calc(7px * 0.75);
-}
-
+    .ColorPicker :global(.react-colorful) {
+        height: calc(200px * 0.75);
+    }
+    .ColorToolsContainer {
+        background-color: var(--color-secondary);
+        border-radius: calc(7px * 0.75);
+        border: calc(1px * 0.75) solid var(--color-separation);
+        gap: calc(4px * 0.75);
+        padding: calc(10px * 0.75);
+        gap: calc(10px * 0.75);
+    }
+    .ActiveColor {
+        width: calc(30px * 0.75);
+        height: calc(30px * 0.75);
+        border: calc(1px * 0.75) solid var(--color-separation);
+    }
+    .HexInput {
+        font-size: calc(16px * 0.75);
+        letter-spacing: calc(0.5px * 0.75);
+    }
+    .PipetteButton {
+        width: calc(17px * 0.75);
+        height: calc(17px * 0.75);
+    }
+    .SaveButton {
+        padding: calc(10px * 0.75);
+        font-size: calc(15px * 0.75);
+        letter-spacing: calc(1px * 0.75);
+        border-radius: calc(7px * 0.75);
+    }
 }
 
 @media (max-width: 1300px) {
-  .ThemeContainer {
-    top:calc((var(--size-topbar) + 15px) * 0.6);
-    right:  calc(50px * 0.6);
-    width: calc(450px * 0.6);
-    box-shadow:  0 0  calc(20px * 0.6) var(--color-shadow);
-    padding:  calc(40px * 0.6)  calc(50px * 0.6);
-    border-radius:  calc(20px * 0.6);
-}
-.BackButton {
-  width:  calc(25px * 0.6);
-  height:  calc(25px * 0.6);
-}
-.Title {
-    font-size:  calc(16px * 0.6);
-}
-.ItemContainer {
-    margin-top:  calc(20px * 0.6);
-    gap:  calc(15px * 0.6);
-}
-.TitleItem {
-    font-size:  calc(15px * 0.6);
-}
-.AspectContainer {
-    border-radius:  calc(7px * 0.6);
-    border:  calc(1px * 0.6) solid var(--color-separation);
-    gap:  calc(4px * 0.6);
-    padding:  calc(4px * 0.6);
-}
+    .ThemeContainer {
+        top: calc((var(--size-topbar) + 15px) * 0.6);
+        right: calc(50px * 0.6);
+        width: calc(450px * 0.6);
+        box-shadow: 0 0 calc(20px * 0.6) var(--color-shadow);
+        padding: calc(40px * 0.6) calc(50px * 0.6);
+        border-radius: calc(20px * 0.6);
+    }
+    .BackButton {
+        width: calc(25px * 0.6);
+        height: calc(25px * 0.6);
+    }
+    .Title {
+        font-size: calc(16px * 0.6);
+    }
+    .ItemContainer {
+        margin-top: calc(20px * 0.6);
+        gap: calc(15px * 0.6);
+    }
+    .TitleItem {
+        font-size: calc(15px * 0.6);
+    }
+    .AspectContainer {
+        border-radius: calc(7px * 0.6);
+        border: calc(1px * 0.6) solid var(--color-separation);
+        gap: calc(4px * 0.6);
+        padding: calc(4px * 0.6);
+    }
 
-.AspectItem {
-    border-radius:  calc(7px * 0.6);
-    border:  calc(1px * 0.6) solid transparent;
-}
+    .AspectItem {
+        border-radius: calc(7px * 0.6);
+        border: calc(1px * 0.6) solid transparent;
+    }
 
-.AspectItem.Selected {
-    border-radius:  calc(7px * 0.6);
-    border:  calc(1px * 0.6) solid var(--color-separation);
-}
-.NameAspectContainer {
-    top: calc(83px * 0.6);
-    padding:  calc(10px * 0.6);
-    font-size:  calc(14px * 0.6);
-    border-radius:  calc(7px * 0.6);
-    border:  calc(1px * 0.6) solid var(--color-separation);
-    box-shadow:  calc(-2px * 0.6)  calc(5px * 0.6)  calc(10px * 0.6) var(--color-shadow);
-}
-.AspectIcon {
-    width:  calc(20px * 0.6);
-    height:  calc(20px * 0.6);
-    margin:  calc(10px * 0.6) auto;
-}
-.ItemTitleContainer {
-    gap:  calc(15px * 0.6);
-}
+    .AspectItem.Selected {
+        border-radius: calc(7px * 0.6);
+        border: calc(1px * 0.6) solid var(--color-separation);
+    }
+    .NameAspectContainer {
+        top: calc(83px * 0.6);
+        padding: calc(10px * 0.6);
+        font-size: calc(14px * 0.6);
+        border-radius: calc(7px * 0.6);
+        border: calc(1px * 0.6) solid var(--color-separation);
+        box-shadow: calc(-2px * 0.6) calc(5px * 0.6) calc(10px * 0.6)
+            var(--color-shadow);
+    }
+    .AspectIcon {
+        width: calc(20px * 0.6);
+        height: calc(20px * 0.6);
+        margin: calc(10px * 0.6) auto;
+    }
+    .ItemTitleContainer {
+        gap: calc(15px * 0.6);
+    }
 
-.ColorPicker :global(.react-colorful) {
-    height:  calc(200px * 0.6);
-}
-.ColorToolsContainer {
-    background-color: var(--color-secondary);
-    border-radius:  calc(7px * 0.6);
-    border:  calc(1px * 0.6) solid var(--color-separation);
-    gap:  calc(4px * 0.6);
-    padding:  calc(10px * 0.6);
-    gap:  calc(10px * 0.6);
-}
-.ActiveColor {
-    width:  calc(30px * 0.6);
-    height:  calc(30px * 0.6);
-    border:  calc(1px * 0.6) solid var(--color-separation);
-}
-.HexInput {
-    font-size:  calc(16px * 0.6);
-    letter-spacing:  calc(0.5px * 0.6);
-}
-.PipetteButton {
-    width:  calc(17px * 0.6);
-    height:  calc(17px * 0.6);
-}
-.SaveButton {
-    padding:  calc(10px * 0.6);
-    font-size:  calc(15px * 0.6);
-    letter-spacing:  calc(1px * 0.6);
-    border-radius:  calc(7px * 0.6);
-}
-
+    .ColorPicker :global(.react-colorful) {
+        height: calc(200px * 0.6);
+    }
+    .ColorToolsContainer {
+        background-color: var(--color-secondary);
+        border-radius: calc(7px * 0.6);
+        border: calc(1px * 0.6) solid var(--color-separation);
+        gap: calc(4px * 0.6);
+        padding: calc(10px * 0.6);
+        gap: calc(10px * 0.6);
+    }
+    .ActiveColor {
+        width: calc(30px * 0.6);
+        height: calc(30px * 0.6);
+        border: calc(1px * 0.6) solid var(--color-separation);
+    }
+    .HexInput {
+        font-size: calc(16px * 0.6);
+        letter-spacing: calc(0.5px * 0.6);
+    }
+    .PipetteButton {
+        width: calc(17px * 0.6);
+        height: calc(17px * 0.6);
+    }
+    .SaveButton {
+        padding: calc(10px * 0.6);
+        font-size: calc(15px * 0.6);
+        letter-spacing: calc(1px * 0.6);
+        border-radius: calc(7px * 0.6);
+    }
 }
 
 @media (max-width: 960px) {
-  .ThemeContainer {
-    top:calc((var(--size-topbar) + 15px) * 0.5);
-    right:  calc(50px * 0.5);
-    width: calc(450px * 0.5);
-    box-shadow:  0 0  calc(20px * 0.5) var(--color-shadow);
-    padding:  calc(40px * 0.5)  calc(50px * 0.5);
-    border-radius:  calc(20px * 0.5);
-}
-.BackButton {
-  width:  calc(25px * 0.5);
-  height:  calc(25px * 0.5);
-}
-.Title {
-    font-size:  calc(16px * 0.5);
-}
-.ItemContainer {
-    margin-top:  calc(20px * 0.5);
-    gap:  calc(15px * 0.5);
-}
-.TitleItem {
-    font-size:  calc(15px * 0.5);
-}
-.AspectContainer {
-    border-radius:  calc(7px * 0.5);
-    border:  calc(1px * 0.5) solid var(--color-separation);
-    gap:  calc(4px * 0.5);
-    padding:  calc(4px * 0.5);
-}
+    .ThemeContainer {
+        top: calc((var(--size-topbar) + 15px) * 0.5);
+        right: calc(50px * 0.5);
+        width: calc(450px * 0.5);
+        box-shadow: 0 0 calc(20px * 0.5) var(--color-shadow);
+        padding: calc(40px * 0.5) calc(50px * 0.5);
+        border-radius: calc(20px * 0.5);
+    }
+    .BackButton {
+        width: calc(25px * 0.5);
+        height: calc(25px * 0.5);
+    }
+    .Title {
+        font-size: calc(16px * 0.5);
+    }
+    .ItemContainer {
+        margin-top: calc(20px * 0.5);
+        gap: calc(15px * 0.5);
+    }
+    .TitleItem {
+        font-size: calc(15px * 0.5);
+    }
+    .AspectContainer {
+        border-radius: calc(7px * 0.5);
+        border: calc(1px * 0.5) solid var(--color-separation);
+        gap: calc(4px * 0.5);
+        padding: calc(4px * 0.5);
+    }
 
-.AspectItem {
-    border-radius:  calc(7px * 0.5);
-    border:  calc(1px * 0.5) solid transparent;
-}
+    .AspectItem {
+        border-radius: calc(7px * 0.5);
+        border: calc(1px * 0.5) solid transparent;
+    }
 
-.AspectItem.Selected {
-    border-radius:  calc(7px * 0.5);
-    border:  calc(1px * 0.5) solid var(--color-separation);
-}
-.NameAspectContainer {
-    top: calc(83px * 0.5);
-    padding:  calc(10px * 0.5);
-    font-size:  calc(14px * 0.5);
-    border-radius:  calc(7px * 0.5);
-    border:  calc(1px * 0.5) solid var(--color-separation);
-    box-shadow:  calc(-2px * 0.5)  calc(5px * 0.5)  calc(10px * 0.5) var(--color-shadow);
-}
-.AspectIcon {
-    width:  calc(20px * 0.5);
-    height:  calc(20px * 0.5);
-    margin:  calc(10px * 0.5) auto;
-}
-.ItemTitleContainer {
-    gap:  calc(15px * 0.5);
-}
+    .AspectItem.Selected {
+        border-radius: calc(7px * 0.5);
+        border: calc(1px * 0.5) solid var(--color-separation);
+    }
+    .NameAspectContainer {
+        top: calc(83px * 0.5);
+        padding: calc(10px * 0.5);
+        font-size: calc(14px * 0.5);
+        border-radius: calc(7px * 0.5);
+        border: calc(1px * 0.5) solid var(--color-separation);
+        box-shadow: calc(-2px * 0.5) calc(5px * 0.5) calc(10px * 0.5)
+            var(--color-shadow);
+    }
+    .AspectIcon {
+        width: calc(20px * 0.5);
+        height: calc(20px * 0.5);
+        margin: calc(10px * 0.5) auto;
+    }
+    .ItemTitleContainer {
+        gap: calc(15px * 0.5);
+    }
 
-.ColorPicker :global(.react-colorful) {
-    height:  calc(200px * 0.5);
-}
-.ColorToolsContainer {
-    background-color: var(--color-secondary);
-    border-radius:  calc(7px * 0.5);
-    border:  calc(1px * 0.5) solid var(--color-separation);
-    gap:  calc(4px * 0.5);
-    padding:  calc(10px * 0.5);
-    gap:  calc(10px * 0.5);
-}
-.ActiveColor {
-    width:  calc(30px * 0.5);
-    height:  calc(30px * 0.5);
-    border:  calc(1px * 0.5) solid var(--color-separation);
-}
-.HexInput {
-    font-size:  calc(16px * 0.5);
-    letter-spacing:  calc(0.5px * 0.5);
-}
-.PipetteButton {
-    width:  calc(17px * 0.5);
-    height:  calc(17px * 0.5);
-}
-.SaveButton {
-    padding:  calc(10px * 0.5);
-    font-size:  calc(15px * 0.5);
-    letter-spacing:  calc(1px * 0.5);
-    border-radius:  calc(7px * 0.5);
-}
-
+    .ColorPicker :global(.react-colorful) {
+        height: calc(200px * 0.5);
+    }
+    .ColorToolsContainer {
+        background-color: var(--color-secondary);
+        border-radius: calc(7px * 0.5);
+        border: calc(1px * 0.5) solid var(--color-separation);
+        gap: calc(4px * 0.5);
+        padding: calc(10px * 0.5);
+        gap: calc(10px * 0.5);
+    }
+    .ActiveColor {
+        width: calc(30px * 0.5);
+        height: calc(30px * 0.5);
+        border: calc(1px * 0.5) solid var(--color-separation);
+    }
+    .HexInput {
+        font-size: calc(16px * 0.5);
+        letter-spacing: calc(0.5px * 0.5);
+    }
+    .PipetteButton {
+        width: calc(17px * 0.5);
+        height: calc(17px * 0.5);
+    }
+    .SaveButton {
+        padding: calc(10px * 0.5);
+        font-size: calc(15px * 0.5);
+        letter-spacing: calc(1px * 0.5);
+        border-radius: calc(7px * 0.5);
+    }
 }

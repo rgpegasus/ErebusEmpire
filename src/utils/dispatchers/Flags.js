@@ -1,6 +1,6 @@
-import { default as JapaneseFlag } from '@resources/pictures/JapaneseFlag.png';
-import { default as FrenchFlag } from '@resources/pictures/FrenchFlag.png';
-import { default as EnglishFlag } from "@resources/pictures/EnglishFlag.png"
+import { default as JapaneseFlag } from "@resources/pictures/JapaneseFlag.png";
+import { default as FrenchFlag } from "@resources/pictures/FrenchFlag.png";
+import { default as EnglishFlag } from "@resources/pictures/EnglishFlag.png";
 function FlagDispatcher(language) {
     if (language === "vostfr") {
         return JapaneseFlag;
@@ -9,8 +9,8 @@ function FlagDispatcher(language) {
     } else if (language === "va") {
         return EnglishFlag;
     }
-    console.log(language)
+    console.log(language);
     return null;
 }
 
-export {FlagDispatcher}
+export { FlagDispatcher };

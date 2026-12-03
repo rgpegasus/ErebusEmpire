@@ -1,0 +1,27 @@
+.Overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 0;
+    transition: all ease 0.1s;
+}
+.Container {
+    width: 500px;
+    height: 300px;
+    background-color: var(--color-secondary);
+    color: var(--color-text-primary);
+    border-radius: 20px;
+    box-shadow: -2px 5px 10px rgba(var(--color-shadow-rgb), 0.75);
+    z-index: 100;
+    transition: all ease 0.3s;
+    overflow: hidden;
+    padding: 30px 50px;
+}

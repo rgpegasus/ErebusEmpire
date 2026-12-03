@@ -1,5 +1,5 @@
 .NavigationContainer {
-    bottom:75px;
+    bottom: 75px;
     width: 100vw;
     position: fixed;
     display: flex;
@@ -24,16 +24,16 @@
     align-items: center;
     justify-content: center;
     border-radius: 20px;
-    background-color: rgba(var(--color-background-rgb), 0.3); 
+    background-color: rgba(var(--color-background-rgb), 0.3);
     cursor: pointer;
 }
 .Desactivate {
-    background-color: rgba(var(--color-background-rgb), 0.1); 
+    background-color: rgba(var(--color-background-rgb), 0.1);
 }
 .Desactivate .ArrowIconLeft {
-    color: rgba(var(--color-text-secondary-rgb), 0.7); 
+    color: rgba(var(--color-text-secondary-rgb), 0.7);
 }
-.ArrowIconLeft, 
+.ArrowIconLeft,
 .ArrowIconRight {
     border-radius: 30px;
     margin: 10px 13px;
@@ -57,7 +57,7 @@
     opacity: 0.9;
 }
 .NavigationBox:hover {
-    background-color: rgba(var(--color-surface-rgb), 0.8); 
+    background-color: rgba(var(--color-surface-rgb), 0.8);
 }
 
 .ArrowIconRight {
